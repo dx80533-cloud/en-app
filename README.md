@@ -1,154 +1,107 @@
-# 字庫派對 · 自架版
+# coach-v34 更新
+- 團體賽新增「詳細比分」：展開選手／隊伍卡片的賽程表時，團體賽每一場下方會列出各場單打、雙打的雙方選手、各局比分與勝負（以該隊的角度顯示，輸方隊伍的比分自動對調）；進行中的場次顯示已打的局。資料來自主辦方 ScoreList（game → 各局 memberA／memberB／scoreA／scoreB），由 elementary_backend.py 的 team_detail 整理，隨每 3 分鐘同步更新。
+- 個人賽的各局比分原本就顯示在「結果」欄。
 
-GEPT 初級～中高級 + 多益 / 雅思核心字 單字複習全棧 App。
-已從平台（妙搭沙箱）遷移為**可完全自主掌控的獨立雲端 App**：自建後端 + 免帳號暱稱登入（裝置綁定）+ 自有資料庫（SQLite 單檔）。
+# coach-v33 更新
+- 確認個人賽與團體賽共用同一組主辦方資料來源（賽事資料 proxy_st.php、各場地現況 JsonDecryptST、直播 livelink_st），線上實際回應已含 12/7 個人賽 80 場單打結果與比分。
+- 棄權場次官方會在比分欄填「棄」，不再顯示成「棄-2」，只標「勝（棄權）／敗」；場地現況的場次名稱容許中間有空白。
 
-- 字庫：**8160 字**（GEPT 初 2216 / 中 2536 / 中高 3072，TOEIC 1250，IELTS 570），繁體中文釋義、音標、英文定義、初/中級雙語例句
-- 學習：5 種測驗題型 + 閃卡、4 種聽力題型（GEPT 聽力練習）、XP / 等級 / 連續天數遊戲化
-- 發音：瀏覽器 Web Speech API（TTS），免金鑰
-- 例句補齊：公開 API（dictionaryapi.dev）批次補齊
-- 主題：6 種風格（預設 / 深夜 / 戰鬥陀螺 / 日漫 / 糖果 / 復古）
-- 登入：**免帳號**，輸入暱稱即進入（裝置識別碼綁定進度，JWT httpOnly cookie）；下次回來自動重進
-- 管理後台：`/admin` 匯入 CSV / JSON 字庫、手動加字、例句批次補齊
+# coach-v32 更新
+- Live 按鈕改依「實際賽況」：後端新增讀取主辦方即時分數頁的各場地現況（JsonDecryptST，與官方頁同一份資料，背景每 30 秒記錄一次）。正在場地上打的比賽→紅色「Live」，連到該場地實際的直播（現場換場地時以實際場地為準，卡片與賽程表的「場地」也同步改成實際場地）；已排在場地上的下一場→黃色「即將開始」；已打完→「觀看回放」；尚未排上場地的未來場次→不顯示按鈕。
+- 打完的比賽會記得實際場地（elementary_state.json，伺服器重啟或重新部署後歸零，歸零後回放按鈕改連賽程表的場地）；直播連結由 elementary_streams_seed.json 預載 12/4、12/7（官方只提供「當天」的連結），之後每天自動記下，另存於 elementary_state.json。12/5、12/6 的連結官方已查不到，這兩天的場次不會有回放按鈕。
+- 成績紀錄／各校獎牌、排序規則、Live 按鈕位置等沿用 v31。
 
----
+# coach-v31 更新
+- 每場賽事新增 Live 按鈕：選手／隊伍卡片「接下來三場」每一行最右邊、展開後的賽程表最右欄，依「日期＋場地」對應主辦方 livelink 的當天各場地 YouTube 直播（本站 /elementary/streams，快取 5 分鐘，取不到的日期沿用上次；沒有直播連結的場次不顯示按鈕）。頁首連結改為「即時分數」（wks1）與「賽事查詢」（wks3），YouTube 頻道直播改為提示請用各場 Live 按鈕。賽事資料來源依序嘗試 wks3、wks2。
+- 排序規則（個人賽、團體賽相同）：只有「麗林國小」置頂（林口國小不再置頂）→ 其他依日期與時間由早到晚 → 已淘汰或賽程已結束的隊伍。選了比賽日期：只列當天實際會打（含已打完）的隊伍，依當天時間；輸入學校／隊伍／選手／年級／項目：同樣順序，依下一場時間。
+- 成績紀錄、各校獎牌：每次即時同步後重新統計；成績紀錄預設改為「目前已確定的名次」，每個項目顯示已完賽場數（資格賽／會內賽），第九名等名次一產生就列出；各校獎牌顯示統計範圍與資料更新時間。
+- 卡片標題區改為「選手資訊按鈕」與「接下來三場」並列，避免按鈕內再包連結（Live 按鈕可直接點擊，不會展開卡片）。
 
-## 一、技術架構
+# coach-v30 更新
+- 國小盃接上主辦方即時成績（mylivescore）：新增 elementary_backend.py 與 /elementary/live（伺服器向 https://wks2.mylivescore.tw/liveresultst/proxy_st.php 取得全部場次，快取 45 秒；官方暫時連不上時沿用最近 10 分鐘內的資料）。頁面每 3 分鐘同步勝負、比分、棄權與賽程異動，對手預測、已淘汰、成績紀錄、各校獎牌隨之更新。頁首「開啟官方即時成績」「即時分數」連結已填入；YouTube 頻道連結仍待官方公告。
+- 排序規則（個人賽、團體賽相同）：
+  1. 預設（無搜尋條件）：新北市麗林國小、新北市林口國小置頂 → 依下一場比賽日期與時間（早到晚）→ 已淘汰最後。
+  2. 搜尋條件只有「比賽日期」：麗林、林口置頂 → 當天比賽時間（早到晚）→ 已淘汰最後。
+  3. 搜尋條件含選手、學校、年級或項目：符合條件者全部列出（含已淘汰），依首戰時間排序，不置頂、不後移。
 
-```
-React 19 + Vite 8 (client/)   ──►  NestJS 10 (server/)  ──►  SQLite 單檔 (data/vocab.db)
-         ▲                                 │
-         └────── axios (/api) ◄────────────┘   JWT httpOnly cookie
-```
+# coach-v29 更新
+國小盃頁面「查詢條件」框右下角新增「匯出 Excel」：依目前分頁（個人賽／團體賽）與查詢條件匯出「XXX出賽總表.xlsx」（XXX＝查詢的學校或選手名，沒有查詢條件則為「出賽總表.xlsx」）。格式參考 114 麗林羽球隊出賽總表：場次／日期／時間／組別／A隊／B隊，每天一個區塊、區塊內場次重新編號，不同日期不同底色（12/4～12/15 固定配色），最後附說明。未確定的後續場次標「(If Win)」，對手未定標「#N勝隊」。選了比賽日期時只匯出當天。純前端產生，不需後端。
 
-- 後端：NestJS 10 + Drizzle ORM（better-sqlite3）
-- 前端：React 19 + Vite + Tailwind v4，SPA 由後端同源提供（`dist/client`）
-- 資料庫：SQLite 單檔，`data/vocab.db`；首次啟動自動建表並 seed 8160 字（`data/wordbank.json`）
-- 認證：免帳號訪客模式——前端產生裝置識別碼，`POST /api/auth/guest` 以暱稱＋裝置識別碼換取 JWT（httpOnly cookie，30 天）；同裝置永遠對應同一帳號，進度跨次瀏覽保留
+# coach-v28 更新
+國小盃頁面（個人賽、團體賽）版面左右拉寬：內容寬度隨螢幕變動，上限 1760px，頁首、內容區、頁尾同寬對齊。修正寬螢幕時內容被擠成窄欄的問題。
 
-## 二、本機快速啟動
+# coach-v27 更新
+國小盃全面改用主辦方 1118 版賽程表：籤表與選手名單重新解析（14 組別、1,897 筆，人數與統計表一致），並載入場地分配表的全部 1,883 場比賽的日期、時間、場地（12/4–12/15）。頁首、使用說明、首頁文字、比賽日期選單（依個人賽／團體賽分頁只列有比賽的日期）同步更新，頁面已無抽籤版與「待更新」字樣。
+- 資料差異：場地分配表與籤表內的時間欄有 3 場不一致（六男單 Q#251、Q#255；五男單 Q#162），以場地分配表為準。
 
-需求：Node.js ≥ 22、npm ≥ 10
+# coach-v26 更新
+修正國小盃頁面與首頁的錯誤說明：日期、時間、場地主辦方已公告，頁面不再寫「尚待官方公告」；賽程時間尚未載入的欄位改顯示「待更新」。實際日期時間場地需寫入 elementary.html 的 PRESET 後才會顯示。
 
-```bash
-npm install
-cp .env.example .env      # 至少修改 JWT_SECRET
-npm run build             # 編譯 server + client
-npm start                 # http://localhost:3000
-```
+# coach-v25 更新
+取消 LED 跑馬燈；頁首下方的流動燈珠條改為連續的流動色條（藍橘漸層持續向左流動，系統設為「減少動態效果」時靜止）。統計數字光暈與上線人數旁的閃爍綠燈維持不變。
 
-開發模式（hot reload）：
+# coach-v24 更新
+首頁與國小盃頁面（個人賽、團體賽）新增 LED 流動效果：頁首下方的流動彩色燈珠條（追逐燈）、琥珀色點陣跑馬燈（含「暫停／播放」按鈕）、頁首統計數字的呼吸光暈、上線人數旁的閃爍綠燈（僅國小盃頁面）。系統設定為「減少動態效果」時自動停用動畫。國高中盃的 /individual/、/team/ 頁面未套用。
 
-```bash
-npm run dev               # server :3000 + client :5173（proxy /api → :3000）
-```
+# coach-v23 更新
+- 國小盃頁面：個人賽的年級選單不再出現四年級（四年級只有團體賽）；視覺改為明亮的競技運動風（斜切分頁、記分板式統計、藍橘配色、男女卡片左側色條）。
+- 修正：移除手動貼上區塊時誤刪即時戰況面板結尾標籤，導致選手卡片被包進該面板；已補回。
 
-## 三、正式部署（VPS / 雲主機）
+# coach-v22 更新
+- 首頁頁首背景改用 hero-elementary-cup.png（與國小盃頁面相同）。
 
-### 方式 A：Docker Compose（建議）
+# coach-v21 更新
+- 國小盃頁面移除「手動貼上即時資料（JSON）」區塊；賽程或賽果日後直接寫入 elementary.html 的 PRESET。
+- 首頁只顯示國小盃個人賽、國小盃團體賽（團體賽連到 /elementary/#team）；國高中盃個人賽、花蓮太平洋團體賽的卡片以 hidden 隱藏（index.html 內仍保留，移除該卡片的 hidden 屬性即可恢復）。/individual/、/team/ 網址仍可直接開啟。首頁標題與說明文字同步改為國小盃。
 
-```bash
-# 1. 設定環境變數
-cat > .env <<'EOF'
-JWT_SECRET=一串很長的隨機字串
-APP_BASE_URL=https://vocab.example.com
-COOKIE_SECURE=true
-GOOGLE_CLIENT_ID=你的-client-id
-GOOGLE_CLIENT_SECRET=你的-client-secret
-EOF
+# coach-v20 更新
+新增 `/elementary/`：115年全國國小盃羽球錦標賽（個人賽／團體賽分頁，14 組別、1,897 筆）。頁首使用 hero-elementary-cup.png，含統計、官方連結（尚待官方公告）、上線人數；選手卡片右側顯示「接下來三場」；新增成績紀錄、各校獎牌分頁；版權宣告位於頁首右上角。
+- 賽程：日期、時間、場地由 elementary.html 內的 SCHED（1118 版場地分配表）載入；勝負與比分可寫入 PRESET；官方即時來源公告後填入 LIVE_URL。
+- 官方連結公告後，填入 elementary.html 的 OFFICIAL_LINKS。
+- live_server.py 新增 /elementary/ 路由與 /elementary/ping；首頁新增國小盃卡片；個人賽、團體賽頂部切換列新增「國小盃」連結。其餘功能未動。
 
-# 2. 啟動
-docker compose up -d --build
-```
+# coach-v19 更新
+首頁、個人賽、團體賽的查詢／選擇區右下角加上「Copyright : JJ Lin」。其餘功能與資料未動。
 
-資料庫與字庫檔會掛載在 `./data`，升級容器不遺失。
+# coach-v18 更新
+團體賽依競賽規程調整判斷邏輯：已過賽程時間改為開賽超過 4 小時或同隊後一場已開賽；頁首日期依規程為 11/21–12/01。詳見「團體賽賽程導入說明.md」。
 
-### 方式 B：直接 Node 執行
+# coach-v17 更新
+請先閱讀「團體賽賽程導入說明.md」：已導入團體賽 1104 賽程（11/21–11/27，352場）、新增賽程總表；個人賽成績紀錄新增前16／32／64強範圍。
 
-```bash
-npm ci
-npm run build
-JWT_SECRET=... APP_BASE_URL=https://vocab.example.com node dist/server/main.js
-```
+# coach-v2 更新
+先閱讀「名單與對手分析更新說明.md」；已整合263隊名單與資格賽對手，另附既有教練匯入說明。
 
-建議用 systemd 或 pm2 管理，並在前面加一層 **Nginx + HTTPS**（見下）。
+# 新增：隱藏教練分析
+請先閱讀「教練分析操作說明.md」。團體賽按 Ctrl + Alt + A 開啟。官方排點尚未接入，先支援已核對資料匯入與受保護分析。
 
-### Nginx 反代範例（HTTPS）
+# 國高中盃羽球個人賽＋團體賽整合版
 
-```nginx
-server {
-  listen 443 ssl;
-  server_name vocab.example.com;
-  ssl_certificate     /etc/letsencrypt/live/vocab.example.com/fullchain.pem;
-  ssl_certificate_key /etc/letsencrypt/live/vocab.example.com/privkey.pem;
+## 功能與網址
+- `/`：賽事選擇首頁。
+- `/individual/`：原 1029 個人賽頁面，保留選手搜尋、晉級路線、即時同步、成績紀錄及各校獎牌。
+- `/team/`：v3 花蓮太平洋團體賽，保留 263 隊查詢、關注、同組隊伍、各點比分待公告介面與紫紅底圖。
+- 各賽事頁最上方可切換賽事或回首頁。
+- 只有 `/individual/proxy` 轉送原包的個人賽資料。團體賽沒有即時資料請求、不沿用個人賽 API。官方五個入口依 v3 保留停用。
+- 共用匿名上線心跳服務。統計以匿名頁面／瀏覽器代碼估計，切換賽事短時間可能重複計數；75 秒未回報移除，服務重啟歸零，不記錄 IP。
 
-  location / {
-    proxy_pass http://127.0.0.1:3000;
-    proxy_set_header Host $host;
-    proxy_set_header X-Forwarded-Proto $scheme;
-    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-  }
-}
-```
+## 本機
+安裝 Python 3，將所有檔案放同一資料夾，執行 `python live_server.py`，開啟 http://localhost:8765。無需安裝第三方 Python 套件。
 
-部署於 HTTPS 時請把 `COOKIE_SECURE=true` 與 `APP_BASE_URL=https://…` 設定正確。
+## GitHub 與 Render
+1. 解壓縮後，把 badminton-unified 資料夾「裡面所有檔案」上傳 GitHub 儲存庫根目錄，不能只上傳 ZIP。
+2. Render → New → Blueprint → Connect 該儲存庫，Branch 選 main、Blueprint Path 為 render.yaml。
+3. 確認 Free 方案，點 Deploy Blueprint。啟動命令為 python live_server.py，無需資料庫與 API Key。
+4. 部署完成後，Render 網址為共用首頁，可直接分享 /individual/ 或 /team/ 子路徑。
+5. 更新既有 Render 服務時可保留服務與網址，將本包所有檔案上傳目前連接的儲存庫。若服務由 Blueprint 管理，請把 render.yaml 的 name 改成現有服務名稱；本包預設為 badminton-unified。勿為保留既有網址另建新服務。
+6. 若不是 Blueprint 管理的既有服務，確認 Root Directory 指向檔案所在處、Build Command 為 echo ok、Start Command 為 python live_server.py，再部署最新提交。
 
-## 四、登入（免帳號）
+## 限制
+個人賽資料與賽果備份沿用使用者提供的 1029 原包，沒有重新抓取或驗證官方最新成績。代理路由以替代回應測試通過，官方即時來源的當下可用性尚未實際驗證。團體賽資料來自使用者提供的 v3，正式賽程與各點比分待官方提供。未完成實機瀏覽器視覺驗證。此為部署包，尚未代為發布至 GitHub 或 Render。
 
-本版已移除 email / Google 帳號登入，改為**暱稱即進場**：
+官方團體連結公告後，修改 team.html 中 OFFICIAL_LINKS。若要頁內整合比分，仍需取得並驗證官方團體賽資料格式。
 
-- 首次使用：首頁輸入暱稱 → 「開始學習」→ 伺服器依裝置識別碼建立訪客帳號並簽發 JWT（httpOnly cookie）
-- 再次使用：自動用本機記住的暱稱與裝置識別碼直接進場，不需輸入
-- 更換暱稱：右上角選單 →「更換暱稱」（清除本機身分與 cookie）
-- 進度、收藏、主題綁定在該裝置的訪客帳號上；清除瀏覽器資料等同換新帳號
+Copyright © JJ Lin
 
-> 舊的 email / Google 登入 API 仍保留於後端但介面不再使用。
-
-## 五、環境變數
-
-| 變數 | 說明 | 預設 |
-|---|---|---|
-| `SERVER_HOST` | 監聽位址 | `0.0.0.0` |
-| `SERVER_PORT` | 埠號 | `3000` |
-| `DB_PATH` | SQLite 檔路徑 | `data/vocab.db` |
-| `SEED_PATH` | 種子字庫 JSON 路徑（首次啟動自動匯入） | `data/wordbank.json` |
-| `JWT_SECRET` | JWT 簽章密鑰，**上線前務必改成隨機長字串** | — |
-| `COOKIE_SECURE` | HTTPS 下設 `true` | `false` |
-| `APP_BASE_URL` | 對外網址 | `http://localhost:3000` |
-| `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` | （保留但未使用，可留空） | 空 |
-
-## 六、資料與備份
-
-- 所有使用者資料都在 **`data/vocab.db`**（SQLite 單檔）。備份 = 複製這個檔案（建議先停寫或使用 SQLite backup）。
-- 字庫種子 `data/wordbank.json` 僅在**空表**時自動匯入；之後加字請用 `/admin` 後台匯入（CSV / JSON，upsert「只補空不覆蓋」）。
-- 手動重置字庫：刪除 `data/vocab.db` 後重啟，即會重新 seed（會同時清掉使用者進度，請先備份）。
-
-## 七、擴充字庫
-
-1. 後台最簡單：登入後右上角選單 →「管理後台」→ 匯入 CSV / JSON
-2. 或編輯 `data/wordbank.json` 加字後，用後台匯入（避免直接重建 DB 清掉進度）
-3. 字庫 JSON 格式（`banks` 可多值：`gept` / `toeic` / `ielts`）：
-
-```json
-[{ "word": "abandon", "display": "abandon", "pos": "v.", "zh": "放棄",
-   "phonetic": "/əˈbændən/", "definition": "to leave completely",
-   "example": "They had to abandon the car.", "banks": ["gept", "toeic"], "level": "中級" }]
-```
-
-## 八、與平台版（妙搭）的差異
-
-| 項目 | 平台版 | 自架版 |
-|---|---|---|
-| 登入 | 僅飛書 / 手機（平台限制） | **免帳號：暱稱即進場（裝置綁定）** |
-| 資料庫 | 平台託管 Postgres | 自有 SQLite 單檔，完全自主 |
-| 部署 | 平台沙箱 | 你自己的伺服器 / Docker |
-| 功能 | 全部既有功能 | 與平台版一致（8160 字 / 5 種題型+閃卡 / 4 種聽力 / 6 主題 / 後台匯入） |
-| 代碼 | 沙箱內，無法存取 | 完整原始碼在你的手上 |
-
-## 九、授權與資料來源
-
-- GEPT 字表：LTTC 官方參考字表（PDF 解析）
-- TOEIC 字表：NGSL Project – TOEIC Service List 1.2（CC BY-SA 4.0）
-- 學術字表：Coxhead AWL（EAP Foundation 頁面）
-- 釋義/音標：ECDICT 開源英中詞典（MIT）
-- 例句：GEPT 初/中級開源語料 + dictionaryapi.dev（Free Dictionary API）
+## v35 大籤表
+國小盃頁（個人賽／團體賽）新增「即時賽況籤表」分頁（原大籤表）：樹狀籤表隨即時成績自動更新；可選資格賽出線區或會內賽。

@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="app-version" content="2.3.0">
+<title>賽事查詢</title>
+<style>
+[hidden]{display:none!important}
+:root{--ink:#18334b;--muted:#627a8e;--paper:#eff4f8;--card:#fff;--line:#d9e4ed;--blue:#126b9f;--blue-d:#0e4056;--blue-l:#e3f0f8;--gold:#f2c230;--gold-l:#fff6d6;--green:#0e7a5a;--green-l:#e2f5ee;--red:#b4372f;--red-l:#fbe9e7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
+header.top{color:#fff;padding:30px max(16px,calc((100% - 1200px)/2)) 22px;border-top:6px solid #53c7e8;background:linear-gradient(120deg,#06182b 0%,#0e4056 55%,#126b9f 100%) center/cover no-repeat;min-height:210px}
+header.top .eyebrow{color:#b6d7e8;font-size:14px;letter-spacing:1px}
+header.top h1{margin:6px 0;font-size:clamp(24px,4.4vw,34px);line-height:1.4}
+header.top .meta{color:#c6dfec}
+header.top .sm{font-size:13px;opacity:.85;margin-top:8px}
+.stats{display:flex;gap:8px 26px;flex-wrap:wrap;margin-top:16px}
+.stats strong{font-size:24px}.stats span{color:#bed9e8;font-size:14px;margin-left:6px}
+.led{height:8px;background:linear-gradient(90deg,#ff6a13 0,#ffd23f 25%,#31c8ff 50%,#0b5fe0 75%,#ff6a13 100%);background-size:360px 100%;animation:led 3s linear infinite}
+@keyframes led{to{background-position:-360px 0}}
+@media (prefers-reduced-motion:reduce){.led{animation:none}}
+main{max-width:1200px;margin:0 auto;padding:18px 16px 40px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tab{font:inherit;cursor:pointer;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink);padding:8px 16px;min-height:40px}
+.tab[aria-selected=true]{background:#18334b;border-color:#18334b;color:#fff;font-weight:600}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:14px}
+.bar input,.bar select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;min-height:40px;background:#fff;color:var(--ink)}
+.bar input[type=search]{flex:1 1 220px;min-width:0}
+.bar select{max-width:100%}
+.hint{color:var(--muted);font-size:13px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:12px;box-shadow:0 4px 18px #14334b0a}
+.card h3{margin:0;font-size:18px;line-height:1.4}
+.sub{color:var(--muted);font-size:14px}
+.badge{display:inline-block;font-size:12.5px;padding:1px 9px;border-radius:99px;background:var(--blue-l);color:var(--blue-d);margin-right:6px;vertical-align:middle}
+.badge.g{background:var(--green-l);color:var(--green)}.badge.y{background:var(--gold-l);color:#7a5b00}.badge.r{background:var(--red-l);color:var(--red)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--muted);font-weight:500;font-size:13px}
+tr.next td{background:var(--gold-l)}
+tr.done td{opacity:.65}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{border:1px solid var(--line);border-radius:8px;padding:2px 9px;background:#f6f9fb;font-size:14px}
+.box{border-left:4px solid var(--blue);background:var(--blue-l);border-radius:6px;padding:8px 12px;margin-top:10px;font-size:14px}
+.box.y{border-color:var(--gold);background:var(--gold-l)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px}
+.grid .card{margin:0}
+.pri{color:#b4372f;font-weight:700}
+.empty{padding:34px;text-align:center;color:var(--muted)}
+button.more{font:inherit;padding:9px 20px;border-radius:8px;border:1px solid var(--line);background:#fff;cursor:pointer}
+.bkwrap{background:#0c2236;border-radius:12px;padding:8px;overflow:auto;max-height:78vh}
+.bkwrap svg text{font-family:"Chakra Petch","Noto Sans TC",system-ui,sans-serif}
+.s{fill:#e8f3fb;font-size:14px}.s.p{fill:#8fb1c9}.s.b{fill:#56778f}.s.hl{fill:#ffd23f;font-weight:700}
+.sc2{fill:#8fb1c9;font-size:12px}
+.m{fill:#8fd1ff;font-size:12px}
+.ln{stroke:#3d6f94;stroke-width:1.6;fill:none}
+.h{fill:#53c7e8;font-size:13px}
+footer{text-align:center;color:var(--muted);padding:20px;font-size:13px}
+.lk{color:var(--blue);text-decoration:underline;cursor:pointer}
+</style>
+</head>
+<body>
+<header class="top" id="top">
+  <div class="eyebrow">BADMINTON · TOURNAMENT</div>
+  <h1 id="title">賽事查詢</h1>
+  <div class="meta" id="meta"></div>
+  <div class="stats" id="stats"></div>
+  <div class="sm">本網站非官方提供；賽程與成績以主辦單位公告與現場叫號為準。<a href="/" style="color:#d6eefb">← 回首頁</a></div>
+</header>
+<div class="led" aria-hidden="true"></div>
+<main>
+  <div class="bar"><input type="search" id="q" placeholder="輸入選手姓名或學校（空白分隔多個關鍵字；各分頁共用，可標示／篩選）" aria-label="搜尋"></div>
+  <div class="tabs" role="tablist" id="tabs">
+    <button class="tab" role="tab" data-t="s" aria-selected="true">選手／學校查詢</button>
+    <button class="tab" role="tab" data-t="g" aria-selected="false">預賽組別表</button>
+    <button class="tab" role="tab" data-t="k" aria-selected="false">決賽籤表</button>
+    <button class="tab" role="tab" data-t="m" aria-selected="false">場次時間表</button>
+    <a class="tab" id="livetab" href="#" style="text-decoration:none;display:inline-flex;align-items:center" hidden>即時賽況籤表</a>
+  </div>
+  <div id="err" class="empty" hidden></div>
+
+  <section id="p-s">
+    <div class="bar">
+      <select id="fev" aria-label="項目"></select>
+      <select id="fdate" aria-label="日期"></select>
+    </div>
+    <div id="sres"></div>
+  </section>
+
+  <section id="p-g" hidden>
+    <div class="bar"><select id="gev" aria-label="項目"></select><span class="hint" id="ginfo"></span></div>
+    <div class="grid" id="gres"></div>
+  </section>
+
+  <section id="p-k" hidden>
+    <div class="bar"><select id="kev" aria-label="項目"></select>
+      <select id="kz" aria-label="縮放"><option value="fit">自動符合視窗</option><option value="0.6">60%</option><option value="0.8">80%</option><option value="1">100%</option><option value="1.2">120%</option></select>
+      <span class="hint" id="kinfo"></span></div>
+    <div class="bkwrap" id="kres"></div>
+  </section>
+
+  <section id="p-m" hidden>
+    <div class="bar"><select id="mdate" aria-label="日期"></select><select id="mcourt" aria-label="場地"></select><select id="mev" aria-label="項目"></select><span class="hint" id="minfo"></span></div>
+    <div class="card" style="padding:6px 8px;overflow:auto"><table id="mres"></table></div>
+    <div style="text-align:center;margin-top:10px"><button class="more" id="mmore" hidden>顯示更多</button></div>
+  </section>
+</main>
+<footer id="foot">Copyright : JJ Lin　｜　通用賽事版 v2.3.0</footer>
+
+<script>
+(function(){
+'use strict';
+var D=null, EV=[], ENT=[], EVBY={}, ENTBY={}, SLUG=(location.pathname.match(/\/e\/([^\/]+)/)||[])[1]||'';
+var YEAR=new Date().getFullYear();
+function $(i){return document.getElementById(i);}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function uniq(a){return a.filter(function(x,i){return a.indexOf(x)===i;});}
+function pad(n){return (n<10?'0':'')+n;}
+
+/* ---------- 資料整理 ---------- */
+function typeName(t){return t==='tri'?'三角形':t==='quad'?'四角形':'對戰';}
+function nameOf(e){return e.names.length?e.names.join('／'):(e.schools[0]||'');}
+function schoolOf(e){var s=uniq(e.schools.filter(Boolean)); return e.names.length?s.join('／'):'';}
+function full(e){return nameOf(e)+(schoolOf(e)?'（'+schoolOf(e)+'）':'');}
+function dateKey(d,t){ if(!d) return null; var m=d.split('/'); var h=(t||'00:00').split(':'); return new Date(YEAR,+m[0]-1,+m[1],+h[0],+h[1]); }
+function ts(d,t){var k=dateKey(d,t); return k?k.getTime():0;}
+function when(m){return (m.date||'')+(m.time?' '+m.time:'');}
+function court(m){return m.court?'場地 '+m.court:'';}
+function prio(e){var P=(D.meta.priority||[]); return e.schools.some(function(s){return P.some(function(p){return s&&s.indexOf(p)>=0;});});}
+
+function prepare(){
+  YEAR=+(D.meta.start||'').slice(0,4)||YEAR;
+  EV=D.events; EV.forEach(function(ev){
+    EVBY[ev.id]=ev; ev.groupBy={};
+    ev.groups.forEach(function(G){
+      if(G.bad) return; ev.groupBy[G.id]=G; G.ev=ev;
+      G.v.forEach(function(v){
+        v.ev=ev; v.g=G; v.id=ev.id+'|'+v.p; v.empty=!v.names.length&&!v.schools.length;
+        if(!v.empty){ ENT.push(v); } ENTBY[v.id]=v;
+      });
+      G.m.forEach(function(m){ m.ev=ev; m.g=G; m.kind='g'; });
+    });
+    if(ev.ko) ev.ko.m.forEach(function(m){ m.ev=ev; m.kind='k'; });
+  });
+}
+function vOf(G,p){return ENTBY[G.ev.id+'|'+p];}
+function resultOf(m){ // 之後接入即時成績時，在 match 上填 w:'a'|'b'、sc:['21-15',...]
+  return m.w?m:null;
+}
+function groupDone(G){return G.m.length>0 && G.m.every(function(m){return !!m.w;});}
+function standings(G){
+  var S={}; G.v.forEach(function(v){S[v.p]={p:v.p,w:0,l:0,d:0};});
+  G.m.forEach(function(m){ if(!m.w) return; var a=S[m.a],b=S[m.b]; if(m.w==='a'){a.w++;b.l++;}else{b.w++;a.l++;}
+    (m.sc||[]).forEach(function(g){var x=String(g).match(/(\d+)\D+(\d+)/); if(x){a.d+=(+x[1])-(+x[2]); b.d-=(+x[1])-(+x[2]);}}); });
+  return Object.keys(S).map(function(k){return S[k];}).sort(function(x,y){return y.w-x.w||y.d-x.d;});
+}
+function rankOf(G,p){var s=standings(G); for(var i=0;i<s.length;i++) if(s[i].p===p) return i+1; return 0;}
+
+/* ---------- 決賽路徑 ---------- */
+function koNode(ko,r,k){for(var i=0;i<ko.m.length;i++){var m=ko.m[i]; if(m.r===r&&m.k===k) return m;} return null;}
+function slotOfEntry(v){
+  var ko=v.ev.ko; if(!ko||!groupDone(v.g)) return 0;
+  var nm=nameOf(v), rk=rankOf(v.g,v.p);
+  for(var i=0;i<ko.slots.length;i++){var s=ko.slots[i];
+    if(s.ref){ if(s.label===v.g.id+rk) return s.s; }
+    else if(s.label && nm && s.label.indexOf(nm)>=0) return s.s; }
+  return 0;
+}
+function koPath(v){
+  var ko=v.ev.ko, s=slotOfEntry(v); if(!s) return null;
+  var R=Math.round(Math.log(ko.size)/Math.log(2)), out=[];
+  for(var r=1;r<=R;r++){ var k=Math.floor((s-1)/Math.pow(2,r)), n=koNode(ko,r,k); if(n&&n.no) out.push(n); }
+  return {slot:s,nodes:out};
+}
+function roundName(ko,r){var R=Math.round(Math.log(ko.size)/Math.log(2)); var left=R-r; return left===0?'冠亞軍賽':left===1?'準決賽':left===2?'八強賽':'第'+r+'輪（'+Math.pow(2,left+1)+'強）';}
+
+/* ---------- 搜尋 ---------- */
+var shown=40, lastList=[];
+function kws(){return $('q').value.trim().split(/\s+/).filter(Boolean);}
+function matchesOf(v){return v.g.m.filter(function(m){return m.a===v.p||m.b===v.p;}).sort(function(x,y){return ts(x.date,x.time)-ts(y.date,y.time);});}
+function nextMatch(v){var now=Date.now(); var ms=matchesOf(v); for(var i=0;i<ms.length;i++){ if(!ms[i].w && ts(ms[i].date,ms[i].time)>=now-40*60000) return ms[i]; } return null;}
+function filtered(){
+  var K=kws(), ev=$('fev').value, dt=$('fdate').value;
+  var list=ENT.filter(function(v){
+    if(ev && v.ev.id!==ev) return false;
+    if(dt && !matchesOf(v).some(function(m){return m.date===dt;})) return false;
+    if(!K.length) return !!(ev||dt);
+    var hay=v.names.join('|')+'|'+v.schools.join('|')+'|'+v.ev.title;
+    return K.every(function(k){return hay.indexOf(k)>=0;});
+  });
+  list.sort(function(a,b){return (prio(b)-prio(a))||(ts(matchesOf(a)[0]&&matchesOf(a)[0].date,matchesOf(a)[0]&&matchesOf(a)[0].time)-ts(matchesOf(b)[0]&&matchesOf(b)[0].date,matchesOf(b)[0]&&matchesOf(b)[0].time));});
+  return list;
+}
+function oppHtml(v,m){var o=vOf(v.g,m.a===v.p?m.b:m.a); return o&&!o.empty?esc(full(o)):'<span class="sub">（輪空／待定）</span>';}
+function cardHtml(v){
+  var G=v.g, ev=v.ev, ms=matchesOf(v), nx=nextMatch(v);
+  var h='<article class="card"><h3>'+(prio(v)?'<span class="pri">★ </span>':'')+esc(nameOf(v))+(v.seed?' <span class="badge y">種子 '+esc(v.seed)+'</span>':'')+'</h3>';
+  h+='<div class="sub">'+esc(schoolOf(v))+'</div>';
+  h+='<div style="margin-top:6px"><span class="badge">'+esc(ev.title)+'</span><span class="badge g">預賽 '+esc(G.id)+' 組・'+typeName(G.type)+'</span>'+(groupDone(G)?'<span class="badge r">預賽已結束</span>':'')+'</div>';
+  var opp=G.v.filter(function(x){return x.p!==v.p&&!x.empty;});
+  if(opp.length) h+='<div class="chips"><span class="sub">同組對手：</span>'+opp.map(function(o){return '<span class="chip">'+esc(full(o))+'</span>';}).join('')+'</div>';
+  h+='<table><thead><tr><th>場次</th><th>時間</th><th>場地</th><th>對手</th><th>結果</th></tr></thead><tbody>';
+  ms.forEach(function(m){
+    var cls=nx&&m===nx?'next':(m.w?'done':''); var res='';
+    if(m.w){ var win=(m.w==='a'?m.a:m.b)===v.p; res=(win?'勝 ':'敗 ')+esc((m.sc||[]).join(' / ')); }
+    else if(nx&&m===nx) res='<span class="badge y">下一場</span>';
+    h+='<tr class="'+cls+'"><td>#'+m.no+'</td><td>'+esc(when(m))+'</td><td>'+esc(court(m))+'</td><td>'+oppHtml(v,m)+'</td><td>'+res+'</td></tr>';
+  });
+  h+='</tbody></table>';
+  // 決賽
+  var ko=ev.ko;
+  if(ko){
+    var rule=ev.rule?esc(ev.rule):'預賽名次依大會規定晉級決賽';
+    if(!groupDone(G)){
+      h+='<div class="box">決賽（'+ko.size+'籤單淘汰）：'+rule+'。<b>預賽結束後才會顯示你的決賽路徑</b>，目前以預賽賽程為準。</div>';
+    } else {
+      var P=koPath(v);
+      if(P){
+        h+='<div class="box y"><b>決賽路徑</b>（籤位 '+P.slot+'）：'+P.nodes.map(function(n){return esc(roundName(ko,n.r))+' #'+n.no+'　'+esc(when(n))+(n.court?'　'+esc(court(n)):'');}).join('<br>')+'</div>';
+      } else {
+        h+='<div class="box y">預賽已結束。決賽籤位（'+rule+'）尚未公布或未晉級；請至「決賽籤表」查看。</div>';
+      }
+    }
+  }
+  return h+'</article>';
+}
+function renderS(){
+  lastList=filtered(); var box=$('sres');
+  if(!kws().length && !$('fev').value && !$('fdate').value){ box.innerHTML='<div class="empty">請輸入選手姓名或學校，或選擇項目／日期。<br><span class="hint">可看到：預賽組別、同組對手、每場時間與場地；預賽結束後顯示決賽路徑。</span></div>'; return; }
+  if(!lastList.length){ box.innerHTML='<div class="empty">找不到符合的選手。</div>'; return; }
+  box.innerHTML='<div class="hint" style="margin-bottom:8px">共 '+lastList.length+' 筆'+(lastList.length>shown?'，先顯示 '+shown+' 筆':'')+'</div>'+lastList.slice(0,shown).map(cardHtml).join('')+(lastList.length>shown?'<div style="text-align:center"><button class="more" id="smore">顯示更多</button></div>':'');
+  var b=$('smore'); if(b) b.onclick=function(){shown+=40; renderS();};
+}
+
+/* ---------- 預賽組別表 ---------- */
+function renderG(){
+  var ev=EVBY[$('gev').value]; if(!ev){return;}
+  var K=kws(), gs=ev.groups.filter(function(G){return !G.bad;});
+  if(K.length) gs=gs.filter(function(G){return G.v.some(function(v){var hay=v.names.join('|')+'|'+v.schools.join('|'); return K.every(function(k){return hay.indexOf(k)>=0;});});});
+  $('ginfo').textContent=ev.title+'：'+gs.length+' 組'+(ev.rule?'　決賽：'+ev.rule:'')+(K.length?'（已依搜尋字詞篩選）':'');
+  $('gres').innerHTML=gs.map(function(G){
+    var st=groupDone(G)?standings(G):null;
+    var h='<article class="card"><h3>'+esc(G.id)+' 組 <span class="badge">'+typeName(G.type)+'</span>'+(st?'<span class="badge r">已結束</span>':'')+'</h3>';
+    h+='<table><tbody>'+G.v.map(function(v){
+      var hit=K.length&&K.every(function(k){return (v.names.join('|')+'|'+v.schools.join('|')).indexOf(k)>=0;});
+      return '<tr><td style="white-space:nowrap">'+esc(v.p)+'</td><td'+(hit?' style="background:var(--gold-l);font-weight:700"':'')+'>'+(v.empty?'<span class="sub">（空）</span>':esc(nameOf(v))+(v.seed?' <span class="badge y">種子'+esc(v.seed)+'</span>':'')+'<div class="sub">'+esc(schoolOf(v))+'</div>')+'</td></tr>';
+    }).join('')+'</tbody></table>';
+    h+='<table style="margin-top:6px"><thead><tr><th>場次</th><th>時間</th><th>場地</th><th>對戰</th></tr></thead><tbody>'+G.m.map(function(m){
+      return '<tr><td>#'+m.no+'</td><td>'+esc(when(m))+'</td><td>'+esc(court(m))+'</td><td>'+esc(m.a)+' vs '+esc(m.b)+(m.w?'　<b>'+esc((m.w==='a'?m.a:m.b))+' 勝</b>':'')+'</td></tr>';
+    }).join('')+'</tbody></table>';
+    if(st) h+='<div class="box" style="margin-top:8px">排名：'+st.map(function(s,i){return (i+1)+'. '+esc(s.p)+'（'+s.w+'勝'+s.l+'敗）';}).join('　')+'</div>';
+    return h+'</article>';
+  }).join('')||'<div class="empty">沒有符合的組別。</div>';
+}
+
+/* ---------- 決賽籤表（SVG） ---------- */
+var PITCH=40, SLOTW=210, COLW=170, PADX=10, PADT=26;
+function slotText(ev,s){
+  if(s.bye) return {t:'輪空',c:'b'};
+  if(s.ref){ return {t:'預賽 '+s.label.replace(/(\D+)(\d+)/,'$1 組第$2名'),c:'p'}; }
+  if(s.label) return {t:s.label,c:'n'};
+  return {t:'預賽晉級者（抽籤位 '+s.s+'）',c:'p'};
+}
+function bracketSvg(ev){
+  var ko=ev.ko, N=ko.size, R=Math.round(Math.log(N)/Math.log(2)), K=kws(), y={}, out=[], i, r, k;
+  for(i=1;i<=N;i++) y['s'+i]=PADT+(i-1)*PITCH+PITCH*0.6;
+  for(r=1;r<=R;r++) for(k=0;k<(N>>r);k++){
+    var a=r===1?y['s'+(2*k+1)]:y['n'+(r-1)+'_'+(2*k)], b=r===1?y['s'+(2*k+2)]:y['n'+(r-1)+'_'+(2*k+1)];
+    y['n'+r+'_'+k]=(a+b)/2;
+  }
+  var W=PADX*2+SLOTW+R*COLW+150, H=PADT+N*PITCH+14, d=[];
+  ko.slots.forEach(function(s){
+    var yy=y['s'+s.s], t=slotText(ev,s), hl=K.length&&K.every(function(x){return t.t.indexOf(x)>=0;});
+    d.push('M'+PADX+' '+yy+'H'+(PADX+SLOTW));
+    out.push('<text class="s '+t.c+(hl?' hl':'')+'" x="'+(PADX+4)+'" y="'+(yy-6)+'">'+esc(t.t)+(s.seed?' ['+esc(s.seed)+']':'')+'</text>');
+  });
+  for(r=1;r<=R;r++){
+    out.push('<text class="h" x="'+(PADX+SLOTW+(r-1)*COLW+4)+'" y="16">'+esc(roundName(ko,r))+'</text>');
+    for(k=0;k<(N>>r);k++){
+      var x0=PADX+SLOTW+(r-1)*COLW, x1=x0+COLW, nd=koNode(ko,r,k), yc=y['n'+r+'_'+k];
+      var ya=r===1?y['s'+(2*k+1)]:y['n'+(r-1)+'_'+(2*k)], yb=r===1?y['s'+(2*k+2)]:y['n'+(r-1)+'_'+(2*k+1)];
+      d.push('M'+x0+' '+ya+'V'+yb);   // 垂直連接線（兩個輸入合流）
+      d.push('M'+x0+' '+yc+'H'+x1);
+      if(nd&&nd.no) out.push('<text class="m" x="'+(x0+6)+'" y="'+(yc-6)+'">#'+nd.no+'</text><text class="m" x="'+(x0+6)+'" y="'+(yc+13)+'">'+esc(when(nd))+(nd.court?'・'+nd.court+'場':'')+'</text>');
+    }
+  }
+  out.push('<text class="h" x="'+(PADX+SLOTW+R*COLW+6)+'" y="'+(y['n'+R+'_0']-8)+'">冠軍</text>');
+  return {w:W,html:'<svg id="ksvg" width="'+W+'" height="'+H+'" viewBox="0 0 '+W+' '+H+'"><path class="ln" d="'+d.join('')+'"/>'+out.join('')+'</svg>'};
+}
+function renderK(){
+  var ev=EVBY[$('kev').value]; if(!ev) return;
+  var box=$('kres');
+  if(!ev.ko){ box.innerHTML='<div class="empty" style="color:#8fb1c9">此項目沒有決賽籤表。</div>'; $('kinfo').textContent=''; return; }
+  var b=bracketSvg(ev); box.innerHTML=b.html;
+  var z=$('kz').value, sc=z==='fit'?Math.min(1,(box.clientWidth-16)/b.w):+z;
+  var svg=$('ksvg'); svg.style.width=(b.w*sc)+'px'; svg.style.height=(parseFloat(svg.getAttribute('height'))*sc)+'px';
+  $('kinfo').textContent=ev.title+'：'+ev.ko.size+' 籤'+(ev.rule?'　'+ev.rule:'');
+}
+
+/* ---------- 場次時間表 ---------- */
+var mshown=120;
+function allMatches(){
+  var L=[]; EV.forEach(function(ev){ ev.groups.forEach(function(G){ if(!G.bad) G.m.forEach(function(m){L.push(m);}); }); if(ev.ko) ev.ko.m.forEach(function(m){ if(m.no) L.push(m); }); });
+  return L;
+}
+function renderM(){
+  var dt=$('mdate').value, ct=$('mcourt').value, ev=$('mev').value, K=kws();
+  var L=allMatches().filter(function(m){
+    if(dt&&m.date!==dt) return false; if(ct&&String(m.court)!==ct) return false; if(ev&&m.ev.id!==ev) return false;
+    if(K.length){ var hay=m.ev.title; if(m.kind==='g'){ [m.a,m.b].forEach(function(p){var v=vOf(m.g,p); if(v) hay+='|'+v.names.join('|')+'|'+v.schools.join('|');}); } if(!K.every(function(k){return hay.indexOf(k)>=0;})) return false; }
+    return true;
+  }).sort(function(a,b){return ts(a.date,a.time)-ts(b.date,b.time)||(a.court||0)-(b.court||0)||a.no-b.no;});
+  $('minfo').textContent='共 '+L.length+' 場';
+  var h='<thead><tr><th>時間</th><th>場地</th><th>項目</th><th>場次</th><th>對戰</th></tr></thead><tbody>';
+  L.slice(0,mshown).forEach(function(m){
+    var vs; if(m.kind==='g'){ var A=vOf(m.g,m.a),B=vOf(m.g,m.b); vs=esc(A?nameOf(A):m.a)+' <span class="sub">vs</span> '+esc(B?nameOf(B):m.b)+' <span class="sub">（預賽'+esc(m.g.id)+'組）</span>'; }
+    else vs='<span class="sub">決賽・'+esc(roundName(m.ev.ko,m.r))+'</span>';
+    h+='<tr><td style="white-space:nowrap">'+esc(when(m))+'</td><td style="white-space:nowrap">'+(m.court||'')+'</td><td>'+esc(m.ev.title)+'</td><td>#'+m.no+'</td><td>'+vs+'</td></tr>';
+  });
+  $('mres').innerHTML=h+'</tbody>'; $('mmore').hidden=L.length<=mshown;
+}
+
+/* ---------- 啟動 ---------- */
+function opts(sel,items,first){ $(sel).innerHTML=(first?'<option value="">'+first+'</option>':'')+items.map(function(x){return '<option value="'+esc(x[0])+'">'+esc(x[1])+'</option>';}).join(''); }
+function setTab(t){
+  ['s','g','k','m'].forEach(function(x){ $('p-'+x).hidden=x!==t; });
+  Array.prototype.forEach.call(document.querySelectorAll('.tab'),function(b){ b.setAttribute('aria-selected',b.dataset.t===t?'true':'false'); });
+  if(t==='g') renderG(); if(t==='k') renderK(); if(t==='m') renderM(); if(t==='s') renderS();
+  try{ history.replaceState(null,'','#'+t); }catch(e){}
+}
+function init(){
+  var M=D.meta; document.title=M.name+'｜賽事查詢'; $('title').textContent=M.name;
+  $('meta').textContent=(M.venue||M.venue_pdf||'')+'　'+(M.start||'')+' ～ '+(M.end||'');
+  var ng=0,nm=0; EV.forEach(function(ev){ ev.groups.forEach(function(G){ if(!G.bad){ng++; nm+=G.m.length;} }); if(ev.ko) nm+=ev.ko.m.filter(function(m){return m.no;}).length; });
+  $('stats').innerHTML='<div><strong>'+EV.length+'</strong><span>項目</span></div><div><strong>'+ENT.length+'</strong><span>參賽者／隊</span></div><div><strong>'+ng+'</strong><span>預賽小組</span></div><div><strong>'+nm+'</strong><span>場次</span></div>';
+  var evs=EV.map(function(e){return [e.id,e.title];});
+  opts('fev',evs,'全部項目'); opts('gev',evs); opts('kev',evs); opts('mev',evs,'全部項目');
+  var dates=uniq(allMatches().map(function(m){return m.date;}).filter(Boolean)).sort(function(a,b){return ts(a)-ts(b);});
+  opts('fdate',dates.map(function(d){return [d,d];}),'全部日期'); opts('mdate',dates.map(function(d){return [d,d];}),'全部日期');
+  var cs=uniq(allMatches().map(function(m){return m.court;}).filter(Boolean)).sort(function(a,b){return a-b;});
+  opts('mcourt',cs.map(function(c){return [c,'場地 '+c];}),'全部場地');
+  if(M.hero){ var im=new Image(); im.onload=function(){ $('top').style.backgroundImage='linear-gradient(90deg,rgba(6,24,43,.9),rgba(6,24,43,.4) 60%,rgba(6,24,43,0)),url(hero.png)'; }; im.src='hero.png'; }
+  $('tabs').onclick=function(e){ var b=e.target.closest('.tab'); if(b) setTab(b.dataset.t); };
+  var dq=null; $('q').oninput=function(){ clearTimeout(dq); dq=setTimeout(function(){shown=40; mshown=120; var t=document.querySelector('.tab[aria-selected=true]').dataset.t; setTab(t);},180); };
+  ['fev','fdate'].forEach(function(i){ $(i).onchange=function(){shown=40; renderS();}; });
+  $('gev').onchange=renderG; $('kev').onchange=renderK; $('kz').onchange=renderK;
+  ['mdate','mcourt','mev'].forEach(function(i){ $(i).onchange=function(){mshown=120; renderM();}; });
+  $('mmore').onclick=function(){mshown+=120; renderM();};
+  window.addEventListener('resize',function(){ if(!$('p-k').hidden && $('kz').value==='fit') renderK(); });
+  if(M.openid){ var a=$('livetab'); a.href='/live/'+M.openid+'/'; a.hidden=false; }
+  var h=(location.hash||'').slice(1); setTab(['s','g','k','m'].indexOf(h)>=0?h:'s');
+}
+fetch('data.json',{cache:'no-cache'}).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); }).then(function(j){ D=j; prepare(); init(); window.__ready=true; })
+.catch(function(e){ var b=$('err'); b.hidden=false; b.textContent='無法載入賽事資料（'+e.message+'）。'; });
+})();
+</script>
+</body>
+</html>

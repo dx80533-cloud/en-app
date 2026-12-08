@@ -1,0 +1,19 @@
+{
+  "slug": "elementary",
+  "name": "115年全國國小盃羽球錦標賽",
+  "short": "國小盃",
+  "venue": "臺北體育館7樓",
+  "start": "2026-12-04",
+  "end": "2026-12-15",
+  "schedule_version": "1118",
+  "schedule_file": "115年全國國小盃羽球錦標賽_賽程表_1118.xlsx",
+  "schedule_sheet": "場地分配表",
+  "priority_schools": ["麗林國小"],
+  "official": {
+    "platform": "mylivescore",
+    "openid": "338839",
+    "hosts": ["wks2", "wks3", "wks1"],
+    "score_host": "wks1",
+    "search_host": "wks3"
+  }
+}

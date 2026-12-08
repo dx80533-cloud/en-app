@@ -1,0 +1,54 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>國小盃羽球賽事查詢</title><style>[hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;background:#eff4f8;color:#18334b;font:16px/1.7 system-ui,"Microsoft JhengHei",sans-serif}header{padding:65px max(24px,calc((100vw - 1120px)/2));background:linear-gradient(90deg,rgba(6,24,43,.9),rgba(6,24,43,.45) 45%,rgba(6,24,43,0) 78%),url('/elementary/hero-elementary-cup.png') center/cover;color:white;min-height:300px}header h1{font-size:clamp(30px,5vw,46px);margin:12px 0}main{max-width:1170px;margin:auto;padding:28px 24px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}.card{padding:28px;background:white;border:1px solid #d4e1eb;border-radius:18px;box-shadow:0 8px 30px #14334b08;display:flex;flex-direction:column}.tag{color:#126b9f;font-size:14px}.team .tag{color:#a92679}.elem .tag{color:#0e7a5a}.elem .btn{background:#0e7a5a}.card h2{line-height:1.5;margin:12px 0}.card p{color:#536b7b}.btn{display:block;margin-top:auto;text-align:center;border-radius:9px;padding:12px 20px;background:#126b9f;color:white;text-decoration:none}.team .btn{background:#a92679}.note{margin-top:24px;padding:18px;background:#fff7e3;border-left:4px solid #d3a23a}footer{text-align:center;padding:30px;color:#536b7b}a:focus-visible{outline:3px solid #d3a23a;outline-offset:3px}@media(max-width:700px){.cards{grid-template-columns:1fr}header{padding:calc(100vw * 941 / 1672 + 18px) 24px 28px;min-height:0;background-image:url('/elementary/hero-elementary-cup.png');background-size:100% auto;background-position:center top;background-repeat:no-repeat;background-color:#09243a}header h1{font-size:clamp(25px,6vw,34px);line-height:1.45;overflow-wrap:anywhere}.card{padding:22px}}.cp-corner{text-align:right;font-size:13px;color:#536b7b;margin-top:10px}
+/* ===== LED 流動效果 ===== */
+.led-strip-wrap{filter:drop-shadow(0 0 4px rgba(255,160,40,.5))}
+.led-strip{height:8px;background:linear-gradient(90deg,#ff6a13 0,#ffd23f 25%,#31c8ff 50%,#0b5fe0 75%,#ff6a13 100%);background-size:360px 100%;animation:led-flow 3s linear infinite}
+@keyframes led-flow{to{background-position:-360px 0}}
+@keyframes led-glow{0%,100%{text-shadow:0 0 0 rgba(120,210,255,0)}50%{text-shadow:0 0 12px rgba(120,210,255,.95)}}
+@keyframes led-blink{0%,100%{opacity:1}50%{opacity:.25}}
+.live-dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#37e67a;box-shadow:0 0 8px #37e67a;margin-right:7px;vertical-align:middle;animation:led-blink 1.4s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.led-strip,.live-dot,.stats strong{animation:none !important}}
+.dtabs{display:flex;gap:8px;margin:10px 0}.dt{font:inherit;border:1px solid #d4e1eb;background:#fff;border-radius:8px;padding:8px 18px;cursor:pointer}.dt[aria-selected=true]{background:#18334b;color:#fff;border-color:#18334b}.de{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;background:#fff;border:1px solid #d4e1eb;border-radius:12px;padding:12px 16px;margin-bottom:10px}.de .n{flex:1 1 280px;font-weight:600;line-height:1.5}.de .m{color:#536b7b;font-size:14px}.pill{display:inline-block;font-size:12.5px;padding:1px 9px;border-radius:99px;background:#e3f0f8;color:#0e4056;margin-right:6px}.pill.on{background:#e2f5ee;color:#0e7a5a}.pill.y{background:#fff6d6;color:#7a5b00}.de a{font-size:14px;color:#126b9f;margin-right:10px}.de a.go{background:#0e7a5a;color:#fff;text-decoration:none;padding:7px 14px;border-radius:8px}.de a.go2{background:#18334b;color:#fff;text-decoration:none;padding:7px 14px;border-radius:8px}</style></head><body><header><small>BADMINTON · 2026</small><h1>115年全國國小盃羽球賽事查詢</h1><p>個人賽與團體賽，一站切換。</p><p style="font-size:13px;line-height:1.6;margin:12px 0 0;color:#fff;opacity:.85">本網站非官方提供</p></header><div class="led-strip-wrap" aria-hidden="true"><div class="led-strip"></div></div><main><div id="regcards"></div><div class="cards" id="fallback"><article class="card" hidden><span class="tag">INDIVIDUAL · 個人賽</span><h2>115年全國國高中盃<br>個人羽球錦標賽</h2><p>查詢選手賽程、晉級路線與即時戰況，保留成績紀錄及各校獎牌功能。</p><a class="btn" href="/individual/">進入個人賽</a></article><article class="card team" hidden><span class="tag">TEAM · 團體賽</span><h2>115年花蓮縣太平洋<br>全國國高中盃團體羽球錦標賽</h2><p>4 組別、263 隊，已導入 11/21–11/27 賽程（日期、時間、場地），提供隊伍搜尋、賽程總表、同組隊伍與關注，已預留團體各點比分介面。</p><a class="btn" href="/team/">進入團體賽</a></article><article class="card elem"><span class="tag">INDIVIDUAL · 個人賽</span><h2>115年全國國小盃<br>羽球錦標賽 個人賽</h2><p>單打與雙打，8 組別、1,614 筆參賽資料；12/7–12/15，臺北體育館7樓。提供選手搜尋、晉級路線、接下來三場與各場 Live 直播按鈕，並有成績紀錄與各校獎牌。勝負與比分每 3 分鐘同步主辦方即時成績。</p><a class="btn" href="/elementary/">進入個人賽</a></article><article class="card elem"><span class="tag">TEAM · 團體賽</span><h2>115年全國國小盃<br>羽球錦標賽 團體賽</h2><p>男團、女團，6 組別、283 隊；12/4–12/8，臺北體育館7樓。提供隊伍搜尋、晉級路線、接下來三場與各場 Live 直播按鈕，並有成績紀錄與各校獎牌。勝負與比分每 3 分鐘同步主辦方即時成績。</p><a class="btn" href="/elementary/#team">進入團體賽</a></article></div><section id="disc" hidden style="margin-top:34px"><h3 style="margin:0 0 6px">官方賽事清單<span style="font-weight:400;color:#536b7b;font-size:14px">　自動抓取，進行中・即將開打</span></h3><div id="discnote" style="color:#8a6a1f;font-size:13px;margin-bottom:8px"></div><div class="dtabs"><button class="dt" data-k="d" aria-selected="true">國內賽</button><button class="dt" data-k="i" aria-selected="false">國際賽</button></div><div id="disclist"></div></section><div id="archive" hidden><h3 style="margin:30px 0 12px;color:#536b7b">已結束賽事（保留查詢）</h3><div class="cards" id="archcards"></div></div><div class="cp-corner">Copyright : JJ Lin</div><div class="note">國小盃賽程依主辦方 1118 版賽程表（2026 年 12 月 4 日至 12 月 15 日），勝負與比分同步主辦方即時成績；每場的 YouTube 直播連結以 Live 按鈕顯示。賽程及成績以主辦單位公告與現場叫號為準。</div></main><footer>Copyright © JJ Lin</footer><script>
+(function(){
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function today(){var d=new Date(); return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);}
+function status(e){var t=today(); if(e.archived) return 'ended'; if(t<e.start) return 'upcoming'; if(t>e.end) return 'ended'; return 'live';}
+var LAB={live:'進行中',upcoming:'即將開始',ended:'已結束'};
+function card(e,c){return '<article class="card elem"><span class="tag">'+esc(c.tag)+' ・ '+LAB[status(e)]+'</span><h2>'+esc(c.title)+'</h2><p>'+esc(c.desc)+'</p><a class="btn" href="'+esc(c.href)+'">'+esc(c.btn||'進入')+'</a></article>';}
+fetch('/registry.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(R){
+  var ev=(R.events||[]).filter(function(e){return !e.hidden;}); if(!ev.length) return;
+  var rank={live:0,upcoming:1,ended:2};
+  ev.sort(function(a,b){return rank[status(a)]-rank[status(b)]||(status(a)==='ended'?b.start.localeCompare(a.start):a.start.localeCompare(b.start));});
+  var cur=ev.filter(function(e){return status(e)!=='ended';}), old=ev.filter(function(e){return status(e)==='ended';});
+  function html(L){return L.map(function(e){return (e.cards||[]).map(function(c){return card(e,c);}).join('');}).join('');}
+  document.getElementById('fallback').hidden=true;
+  var rc=document.getElementById('regcards'); rc.className='cards'; rc.innerHTML=html(cur.length?cur:old);
+  if(cur.length&&old.length){document.getElementById('archive').hidden=false; document.getElementById('archcards').innerHTML=html(old);}
+  var h1=document.querySelector('header h1'); if(ev.length>1||cur.length===0){h1.textContent=cur.length?'羽球賽事查詢':ev[0].name+'（已結束・保留查詢）';} else {h1.textContent=ev[0].name+'賽事查詢';}
+}).catch(function(){});
+})();
+</script><script>
+(function(){
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+var D=null,R=[],RDY={},tab='d';
+function md(a,b){function f(x){return +x.slice(5,7)+'/'+ +x.slice(8,10);} return a===b?f(a):f(a)+'–'+f(b);}
+function render(){
+  var L=D.events.filter(function(e){return e.intl===(tab==='i');});
+  document.getElementById('disclist').innerHTML=L.length?L.map(function(e){
+    var mine=R.filter(function(r){return r.openid===e.id&&!r.hidden;})[0];
+    var h='<div class="de"><div class="n">'+esc(e.name)+'<div class="m">'+esc(md(e.start,e.end))+(e.venue?'・'+esc(e.venue):'')+'</div></div>'
+      +'<span class="pill'+(e.live?' on':' y')+'">'+esc(e.state)+'</span>'+(e.official&&!e.live?'<span class="pill">'+esc(e.official)+'</span>':'');
+    if(mine) h+='<a class="go" href="'+esc(mine.url)+'">進入本站查詢</a>';
+    h+='<a class="go2" href="'+(mine&&mine.type==='legacy'?esc(mine.url)+'#bracket':'/live/'+esc(e.id)+'/')+'">即時賽況籤表</a>';
+    h+='<a href="'+esc(e.links.score)+'" target="_blank" rel="noopener">官方即時分數</a>'+(mine?'':'<a href="'+esc(e.links.matches)+'" target="_blank" rel="noopener">賽事查詢</a>');
+    return h+'</div>';}).join(''):'<div class="de"><span class="m">目前沒有'+(tab==='i'?'國際賽':'國內賽')+'。</span></div>';
+  Array.prototype.forEach.call(document.querySelectorAll('.dt'),function(b){b.setAttribute('aria-selected',b.dataset.k===tab?'true':'false');});
+}
+Promise.all([fetch('/discover').then(function(r){if(!r.ok)throw 0;return r.json();}),fetch('/registry.json').then(function(r){return r.ok?r.json():{events:[]};}).catch(function(){return {events:[]};}),fetch('/live/ready').then(function(r){return r.ok?r.json():{};}).catch(function(){return {};})]).then(function(a){
+  D=a[0]; R=a[1].events||[]; RDY=a[2]||{}; document.getElementById('disc').hidden=false;
+  document.getElementById('discnote').textContent=D.note||'';
+  if(!D.events.some(function(e){return !e.intl;})&&D.events.some(function(e){return e.intl;})) tab='i';
+  render();
+  document.querySelector('.dtabs').onclick=function(e){var b=e.target.closest('.dt'); if(b){tab=b.dataset.k; render();}};
+}).catch(function(){});
+})();
+</script></body></html>

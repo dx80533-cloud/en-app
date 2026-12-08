@@ -1,0 +1,53 @@
+{
+  "matches": [
+    {
+      "id": "DEMO-001",
+      "category": "國中男子團體",
+      "teamA": "示範甲隊",
+      "teamB": "示範乙隊",
+      "playedAt": "2026-10-30T09:00",
+      "source": "格式示範，非真實賽事；正式匯入前請換成官方來源",
+      "winner": null,
+      "points": [
+        {
+          "order": 1,
+          "type": "singles",
+          "playersA": [
+            {
+              "id": "DEMO-A1",
+              "name": "示範選手甲",
+              "school": "示範甲校"
+            }
+          ],
+          "playersB": [
+            {
+              "id": "DEMO-B1",
+              "name": "示範選手乙",
+              "school": "示範乙校"
+            }
+          ],
+          "winner": null,
+          "walkover": false,
+          "games": []
+        }
+      ]
+    }
+  ],
+  "individuals": [
+    {
+      "event": "國男單",
+      "type": "singles",
+      "date": "2026-10-29",
+      "players": [
+        {
+          "id": "DEMO-A1",
+          "name": "示範選手甲",
+          "school": "示範甲校"
+        }
+      ],
+      "result": "待填寫已核對結果",
+      "rank": null,
+      "source": "格式示範，非真實個人賽成績"
+    }
+  ]
+}

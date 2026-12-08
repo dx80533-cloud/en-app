@@ -1,0 +1,5958 @@
+{
+ "updatedAt": "2026-11-05T16:32:44+08:00",
+ "teams": [
+  {
+   "teamId": 0,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G1-1-2",
+     "at": "2026-11-23T14:00",
+     "round": "小組賽 第1組",
+     "opponent": "觀音高中C",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G1-1-3",
+     "at": "2026-11-25T09:00",
+     "round": "小組賽 第1組",
+     "opponent": "新北市瑞芳高工B",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 1,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G1-1-2",
+     "at": "2026-11-23T14:00",
+     "round": "小組賽 第1組",
+     "opponent": "興達竹崎高中A",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G1-2-3",
+     "at": "2026-11-24T11:40",
+     "round": "小組賽 第1組",
+     "opponent": "新北市瑞芳高工B",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 2,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G1-2-3",
+     "at": "2026-11-24T11:40",
+     "round": "小組賽 第1組",
+     "opponent": "觀音高中C",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G1-1-3",
+     "at": "2026-11-25T09:00",
+     "round": "小組賽 第1組",
+     "opponent": "興達竹崎高中A",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 3,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G2-4-5",
+     "at": "2026-11-23T14:00",
+     "round": "小組賽 第2組",
+     "opponent": "東港高中",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G2-4-6",
+     "at": "2026-11-25T09:00",
+     "round": "小組賽 第2組",
+     "opponent": "東泰高中A",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 4,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G2-4-5",
+     "at": "2026-11-23T14:00",
+     "round": "小組賽 第2組",
+     "opponent": "勇源新北高中B",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G2-5-6",
+     "at": "2026-11-24T13:00",
+     "round": "小組賽 第2組",
+     "opponent": "東泰高中A",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 5,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G2-5-6",
+     "at": "2026-11-24T13:00",
+     "round": "小組賽 第2組",
+     "opponent": "東港高中",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G2-4-6",
+     "at": "2026-11-25T09:00",
+     "round": "小組賽 第2組",
+     "opponent": "勇源新北高中B",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 6,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G3-7-8",
+     "at": "2026-11-23T14:00",
+     "round": "小組賽 第3組",
+     "opponent": "合庫新莊B",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G3-7-9",
+     "at": "2026-11-25T09:00",
+     "round": "小組賽 第3組",
+     "opponent": "亞柏雄中B",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 7,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G3-7-8",
+     "at": "2026-11-23T14:00",
+     "round": "小組賽 第3組",
+     "opponent": "東芳田中高中A",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G3-8-9",
+     "at": "2026-11-24T13:00",
+     "round": "小組賽 第3組",
+     "opponent": "亞柏雄中B",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 8,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G3-8-9",
+     "at": "2026-11-24T13:00",
+     "round": "小組賽 第3組",
+     "opponent": "合庫新莊B",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G3-7-9",
+     "at": "2026-11-25T09:00",
+     "round": "小組賽 第3組",
+     "opponent": "東芳田中高中A",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 9,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G4-10-11",
+     "at": "2026-11-23T14:00",
+     "round": "小組賽 第4組",
+     "opponent": "中租新豐C",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G4-10-12",
+     "at": "2026-11-25T09:00",
+     "round": "小組賽 第4組",
+     "opponent": "勇源松山Ｂ",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 10,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G4-10-11",
+     "at": "2026-11-23T14:00",
+     "round": "小組賽 第4組",
+     "opponent": "勇源新北高中A",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G4-11-12",
+     "at": "2026-11-24T13:00",
+     "round": "小組賽 第4組",
+     "opponent": "勇源松山Ｂ",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 11,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G4-11-12",
+     "at": "2026-11-24T13:00",
+     "round": "小組賽 第4組",
+     "opponent": "中租新豐C",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G4-10-12",
+     "at": "2026-11-25T09:00",
+     "round": "小組賽 第4組",
+     "opponent": "勇源新北高中A",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 12,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G5-13-14",
+     "at": "2026-11-23T14:00",
+     "round": "小組賽 第5組",
+     "opponent": "亞柏日香竹山B",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G5-13-15",
+     "at": "2026-11-25T09:00",
+     "round": "小組賽 第5組",
+     "opponent": "屏東縣大同高中B",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 13,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G5-13-14",
+     "at": "2026-11-23T14:00",
+     "round": "小組賽 第5組",
+     "opponent": "土銀斗南高中A",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G5-14-15",
+     "at": "2026-11-24T13:00",
+     "round": "小組賽 第5組",
+     "opponent": "屏東縣大同高中B",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 14,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G5-14-15",
+     "at": "2026-11-24T13:00",
+     "round": "小組賽 第5組",
+     "opponent": "亞柏日香竹山B",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G5-13-15",
+     "at": "2026-11-25T09:00",
+     "round": "小組賽 第5組",
+     "opponent": "土銀斗南高中A",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 15,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G6-16-17",
+     "at": "2026-11-23T15:20",
+     "round": "小組賽 第6組",
+     "opponent": "南寧高中",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G6-16-18",
+     "at": "2026-11-25T09:00",
+     "round": "小組賽 第6組",
+     "opponent": "亞柏日香竹山D",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 16,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G6-16-17",
+     "at": "2026-11-23T15:20",
+     "round": "小組賽 第6組",
+     "opponent": "勇源合庫基中C",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G6-17-18",
+     "at": "2026-11-24T13:00",
+     "round": "小組賽 第6組",
+     "opponent": "亞柏日香竹山D",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 17,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G6-17-18",
+     "at": "2026-11-24T13:00",
+     "round": "小組賽 第6組",
+     "opponent": "南寧高中",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G6-16-18",
+     "at": "2026-11-25T09:00",
+     "round": "小組賽 第6組",
+     "opponent": "勇源合庫基中C",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 18,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G7-19-20",
+     "at": "2026-11-23T15:20",
+     "round": "小組賽 第7組",
+     "opponent": "土銀南崁高中A",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G7-19-21",
+     "at": "2026-11-25T09:00",
+     "round": "小組賽 第7組",
+     "opponent": "土銀斗南高中B",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 19,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G7-19-20",
+     "at": "2026-11-23T15:20",
+     "round": "小組賽 第7組",
+     "opponent": "合庫新莊A",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G7-20-21",
+     "at": "2026-11-24T13:00",
+     "round": "小組賽 第7組",
+     "opponent": "土銀斗南高中B",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 20,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G7-20-21",
+     "at": "2026-11-24T13:00",
+     "round": "小組賽 第7組",
+     "opponent": "土銀南崁高中A",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G7-19-21",
+     "at": "2026-11-25T09:00",
+     "round": "小組賽 第7組",
+     "opponent": "合庫新莊A",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 21,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G8-22-23",
+     "at": "2026-11-23T15:20",
+     "round": "小組賽 第8組",
+     "opponent": "泰北高中A",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G8-22-24",
+     "at": "2026-11-25T09:00",
+     "round": "小組賽 第8組",
+     "opponent": "台電成淵（成）",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 22,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G8-22-23",
+     "at": "2026-11-23T15:20",
+     "round": "小組賽 第8組",
+     "opponent": "土銀南崁高中B",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G8-23-24",
+     "at": "2026-11-24T13:00",
+     "round": "小組賽 第8組",
+     "opponent": "台電成淵（成）",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 23,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G8-23-24",
+     "at": "2026-11-24T13:00",
+     "round": "小組賽 第8組",
+     "opponent": "泰北高中A",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G8-22-24",
+     "at": "2026-11-25T09:00",
+     "round": "小組賽 第8組",
+     "opponent": "土銀南崁高中B",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 24,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G9-25-26",
+     "at": "2026-11-23T15:20",
+     "round": "小組賽 第9組",
+     "opponent": "亞柏雄中C",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G9-25-27",
+     "at": "2026-11-25T09:00",
+     "round": "小組賽 第9組",
+     "opponent": "新北市瑞芳高工A",
+     "court": "第9場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 25,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G9-25-26",
+     "at": "2026-11-23T15:20",
+     "round": "小組賽 第9組",
+     "opponent": "亞柏日香竹山C",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G9-26-27",
+     "at": "2026-11-24T13:00",
+     "round": "小組賽 第9組",
+     "opponent": "新北市瑞芳高工A",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 26,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G9-26-27",
+     "at": "2026-11-24T13:00",
+     "round": "小組賽 第9組",
+     "opponent": "亞柏雄中C",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G9-25-27",
+     "at": "2026-11-25T09:00",
+     "round": "小組賽 第9組",
+     "opponent": "亞柏日香竹山C",
+     "court": "第9場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 27,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G10-28-29",
+     "at": "2026-11-23T15:20",
+     "round": "小組賽 第10組",
+     "opponent": "觀音高中A",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G10-28-30",
+     "at": "2026-11-24T13:00",
+     "round": "小組賽 第10組",
+     "opponent": "台電成淵（淵）",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G10-28-31",
+     "at": "2026-11-25T09:00",
+     "round": "小組賽 第10組",
+     "opponent": "勇源合庫基中B",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 28,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G10-30-31",
+     "at": "2026-11-23T15:20",
+     "round": "小組賽 第10組",
+     "opponent": "台電成淵（淵）",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G10-29-31",
+     "at": "2026-11-24T13:00",
+     "round": "小組賽 第10組",
+     "opponent": "觀音高中A",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G10-28-31",
+     "at": "2026-11-25T09:00",
+     "round": "小組賽 第10組",
+     "opponent": "嘉義高工A",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 29,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G10-28-29",
+     "at": "2026-11-23T15:20",
+     "round": "小組賽 第10組",
+     "opponent": "嘉義高工A",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G10-29-31",
+     "at": "2026-11-24T13:00",
+     "round": "小組賽 第10組",
+     "opponent": "勇源合庫基中B",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G10-29-30",
+     "at": "2026-11-25T10:20",
+     "round": "小組賽 第10組",
+     "opponent": "台電成淵（淵）",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 30,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G10-30-31",
+     "at": "2026-11-23T15:20",
+     "round": "小組賽 第10組",
+     "opponent": "勇源合庫基中B",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G10-28-30",
+     "at": "2026-11-24T13:00",
+     "round": "小組賽 第10組",
+     "opponent": "嘉義高工A",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G10-29-30",
+     "at": "2026-11-25T10:20",
+     "round": "小組賽 第10組",
+     "opponent": "觀音高中A",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 31,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G11-32-33",
+     "at": "2026-11-23T15:20",
+     "round": "小組賽 第11組",
+     "opponent": "土銀百齡C",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G11-32-34",
+     "at": "2026-11-25T10:20",
+     "round": "小組賽 第11組",
+     "opponent": "興達竹崎高中C",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 32,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G11-32-33",
+     "at": "2026-11-23T15:20",
+     "round": "小組賽 第11組",
+     "opponent": "中租新豐A",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G11-33-34",
+     "at": "2026-11-24T14:20",
+     "round": "小組賽 第11組",
+     "opponent": "興達竹崎高中C",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 33,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G11-33-34",
+     "at": "2026-11-24T14:20",
+     "round": "小組賽 第11組",
+     "opponent": "土銀百齡C",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G11-32-34",
+     "at": "2026-11-25T10:20",
+     "round": "小組賽 第11組",
+     "opponent": "中租新豐A",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 34,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G12-35-36",
+     "at": "2026-11-23T15:20",
+     "round": "小組賽 第12組",
+     "opponent": "台電后綜(白)",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G12-35-37",
+     "at": "2026-11-25T10:20",
+     "round": "小組賽 第12組",
+     "opponent": "泰北高中B",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 35,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G12-35-36",
+     "at": "2026-11-23T15:20",
+     "round": "小組賽 第12組",
+     "opponent": "仁武高中",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G12-36-37",
+     "at": "2026-11-24T14:20",
+     "round": "小組賽 第12組",
+     "opponent": "泰北高中B",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 36,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G12-36-37",
+     "at": "2026-11-24T14:20",
+     "round": "小組賽 第12組",
+     "opponent": "台電后綜(白)",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G12-35-37",
+     "at": "2026-11-25T10:20",
+     "round": "小組賽 第12組",
+     "opponent": "仁武高中",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 37,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G13-38-39",
+     "at": "2026-11-23T15:20",
+     "round": "小組賽 第13組",
+     "opponent": "東芳田中高中B",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G13-38-40",
+     "at": "2026-11-25T10:20",
+     "round": "小組賽 第13組",
+     "opponent": "興達竹崎高中B",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 38,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G13-38-39",
+     "at": "2026-11-23T15:20",
+     "round": "小組賽 第13組",
+     "opponent": "屏東縣大同高中A",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G13-39-40",
+     "at": "2026-11-24T14:20",
+     "round": "小組賽 第13組",
+     "opponent": "興達竹崎高中B",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 39,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G13-39-40",
+     "at": "2026-11-24T14:20",
+     "round": "小組賽 第13組",
+     "opponent": "東芳田中高中B",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G13-38-40",
+     "at": "2026-11-25T10:20",
+     "round": "小組賽 第13組",
+     "opponent": "屏東縣大同高中A",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 40,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G14-41-42",
+     "at": "2026-11-23T15:20",
+     "round": "小組賽 第14組",
+     "opponent": "台電后綜(紅)",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G14-41-43",
+     "at": "2026-11-25T10:20",
+     "round": "小組賽 第14組",
+     "opponent": "中租大同B",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 41,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G14-41-42",
+     "at": "2026-11-23T15:20",
+     "round": "小組賽 第14組",
+     "opponent": "勇源新北高中C",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G14-42-43",
+     "at": "2026-11-24T14:20",
+     "round": "小組賽 第14組",
+     "opponent": "中租大同B",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 42,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G14-42-43",
+     "at": "2026-11-24T14:20",
+     "round": "小組賽 第14組",
+     "opponent": "台電后綜(紅)",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G14-41-43",
+     "at": "2026-11-25T10:20",
+     "round": "小組賽 第14組",
+     "opponent": "勇源新北高中C",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 43,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G15-44-45",
+     "at": "2026-11-23T16:40",
+     "round": "小組賽 第15組",
+     "opponent": "屏東縣立枋寮高中",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G15-44-46",
+     "at": "2026-11-25T10:20",
+     "round": "小組賽 第15組",
+     "opponent": "苗栗縣立大同高中B",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 44,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G15-44-45",
+     "at": "2026-11-23T16:40",
+     "round": "小組賽 第15組",
+     "opponent": "土銀百齡B",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G15-45-46",
+     "at": "2026-11-24T14:20",
+     "round": "小組賽 第15組",
+     "opponent": "苗栗縣立大同高中B",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 45,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G15-45-46",
+     "at": "2026-11-24T14:20",
+     "round": "小組賽 第15組",
+     "opponent": "屏東縣立枋寮高中",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G15-44-46",
+     "at": "2026-11-25T10:20",
+     "round": "小組賽 第15組",
+     "opponent": "土銀百齡B",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 46,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G16-47-48",
+     "at": "2026-11-23T16:40",
+     "round": "小組賽 第16組",
+     "opponent": "新北高工",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G16-47-49",
+     "at": "2026-11-25T10:20",
+     "round": "小組賽 第16組",
+     "opponent": "亞柏日香竹山A",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 47,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G16-47-48",
+     "at": "2026-11-23T16:40",
+     "round": "小組賽 第16組",
+     "opponent": "觀音高中B",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G16-48-49",
+     "at": "2026-11-24T14:20",
+     "round": "小組賽 第16組",
+     "opponent": "亞柏日香竹山A",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 48,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G16-48-49",
+     "at": "2026-11-24T14:20",
+     "round": "小組賽 第16組",
+     "opponent": "新北高工",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G16-47-49",
+     "at": "2026-11-25T10:20",
+     "round": "小組賽 第16組",
+     "opponent": "觀音高中B",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 49,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G17-50-51",
+     "at": "2026-11-23T16:40",
+     "round": "小組賽 第17組",
+     "opponent": "興達竹崎高中D",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G17-50-52",
+     "at": "2026-11-25T10:20",
+     "round": "小組賽 第17組",
+     "opponent": "東泰高中B",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 50,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G17-50-51",
+     "at": "2026-11-23T16:40",
+     "round": "小組賽 第17組",
+     "opponent": "大園國際高中",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G17-51-52",
+     "at": "2026-11-24T14:20",
+     "round": "小組賽 第17組",
+     "opponent": "東泰高中B",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 51,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G17-51-52",
+     "at": "2026-11-24T14:20",
+     "round": "小組賽 第17組",
+     "opponent": "興達竹崎高中D",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G17-50-52",
+     "at": "2026-11-25T10:20",
+     "round": "小組賽 第17組",
+     "opponent": "大園國際高中",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 52,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G18-53-54",
+     "at": "2026-11-23T16:40",
+     "round": "小組賽 第18組",
+     "opponent": "嘉義高工B",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G18-53-55",
+     "at": "2026-11-25T10:20",
+     "round": "小組賽 第18組",
+     "opponent": "西苑合庫B",
+     "court": "第9場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 53,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G18-53-54",
+     "at": "2026-11-23T16:40",
+     "round": "小組賽 第18組",
+     "opponent": "中租新豐B",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G18-54-55",
+     "at": "2026-11-24T14:20",
+     "round": "小組賽 第18組",
+     "opponent": "西苑合庫B",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 54,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G18-54-55",
+     "at": "2026-11-24T14:20",
+     "round": "小組賽 第18組",
+     "opponent": "嘉義高工B",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G18-53-55",
+     "at": "2026-11-25T10:20",
+     "round": "小組賽 第18組",
+     "opponent": "中租新豐B",
+     "court": "第9場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 55,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G19-56-57",
+     "at": "2026-11-23T16:40",
+     "round": "小組賽 第19組",
+     "opponent": "崇實高工B",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G19-56-58",
+     "at": "2026-11-25T10:20",
+     "round": "小組賽 第19組",
+     "opponent": "興達竹崎高中X",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 56,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G19-56-57",
+     "at": "2026-11-23T16:40",
+     "round": "小組賽 第19組",
+     "opponent": "台電成淵（高）",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G19-57-58",
+     "at": "2026-11-24T14:20",
+     "round": "小組賽 第19組",
+     "opponent": "興達竹崎高中X",
+     "court": "第9場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 57,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G19-57-58",
+     "at": "2026-11-24T14:20",
+     "round": "小組賽 第19組",
+     "opponent": "崇實高工B",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G19-56-58",
+     "at": "2026-11-25T10:20",
+     "round": "小組賽 第19組",
+     "opponent": "台電成淵（高）",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 58,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G20-59-60",
+     "at": "2026-11-23T16:40",
+     "round": "小組賽 第20組",
+     "opponent": "崇實高工A",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G20-59-61",
+     "at": "2026-11-25T11:40",
+     "round": "小組賽 第20組",
+     "opponent": "勇源松山Ａ",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 59,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G20-59-60",
+     "at": "2026-11-23T16:40",
+     "round": "小組賽 第20組",
+     "opponent": "西苑合庫C",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G20-60-61",
+     "at": "2026-11-24T14:20",
+     "round": "小組賽 第20組",
+     "opponent": "勇源松山Ａ",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 60,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-G20-60-61",
+     "at": "2026-11-24T14:20",
+     "round": "小組賽 第20組",
+     "opponent": "崇實高工A",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高男團-G20-59-61",
+     "at": "2026-11-25T11:40",
+     "round": "小組賽 第20組",
+     "opponent": "西苑合庫C",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 61,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-M14",
+     "at": "2026-11-26T10:20",
+     "round": "會內賽 16強賽 #14",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 62,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-M2",
+     "at": "2026-11-25T13:00",
+     "round": "會內賽 第1輪 #2",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 63,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-M16",
+     "at": "2026-11-26T10:20",
+     "round": "會內賽 16強賽 #16",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 64,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-M5",
+     "at": "2026-11-25T14:20",
+     "round": "會內賽 第1輪 #5",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 65,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-M8",
+     "at": "2026-11-25T14:20",
+     "round": "會內賽 第1輪 #8",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 66,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-M10",
+     "at": "2026-11-25T14:20",
+     "round": "會內賽 第1輪 #10",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 67,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-M12",
+     "at": "2026-11-25T14:20",
+     "round": "會內賽 第1輪 #12",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 68,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高男團-M21",
+     "at": "2026-11-26T11:40",
+     "round": "會內賽 16強賽 #21",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 69,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-G1-1-2",
+     "at": "2026-11-24T11:40",
+     "round": "小組賽 第1組",
+     "opponent": "興達竹崎高中B",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G1-1-3",
+     "at": "2026-11-25T14:20",
+     "round": "小組賽 第1組",
+     "opponent": "勇源治平",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 70,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-G1-1-2",
+     "at": "2026-11-24T11:40",
+     "round": "小組賽 第1組",
+     "opponent": "勇源松山",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G1-2-3",
+     "at": "2026-11-25T11:40",
+     "round": "小組賽 第1組",
+     "opponent": "勇源治平",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 71,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-G1-2-3",
+     "at": "2026-11-25T11:40",
+     "round": "小組賽 第1組",
+     "opponent": "興達竹崎高中B",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G1-1-3",
+     "at": "2026-11-25T14:20",
+     "round": "小組賽 第1組",
+     "opponent": "勇源松山",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 72,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-G2-4-5",
+     "at": "2026-11-24T11:40",
+     "round": "小組賽 第2組",
+     "opponent": "東泰高中",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G2-4-6",
+     "at": "2026-11-25T15:40",
+     "round": "小組賽 第2組",
+     "opponent": "嘉義高工B",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 73,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-G2-4-5",
+     "at": "2026-11-24T11:40",
+     "round": "小組賽 第2組",
+     "opponent": "勇源合庫基中A",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G2-5-6",
+     "at": "2026-11-25T11:40",
+     "round": "小組賽 第2組",
+     "opponent": "嘉義高工B",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 74,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-G2-5-6",
+     "at": "2026-11-25T11:40",
+     "round": "小組賽 第2組",
+     "opponent": "東泰高中",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G2-4-6",
+     "at": "2026-11-25T15:40",
+     "round": "小組賽 第2組",
+     "opponent": "勇源合庫基中A",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 75,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-G3-7-8",
+     "at": "2026-11-24T11:40",
+     "round": "小組賽 第3組",
+     "opponent": "勇源新北高中A",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G3-7-9",
+     "at": "2026-11-25T15:40",
+     "round": "小組賽 第3組",
+     "opponent": "興達竹崎高中A",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 76,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-G3-7-8",
+     "at": "2026-11-24T11:40",
+     "round": "小組賽 第3組",
+     "opponent": "西松高中B",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G3-8-9",
+     "at": "2026-11-25T11:40",
+     "round": "小組賽 第3組",
+     "opponent": "興達竹崎高中A",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 77,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-G3-8-9",
+     "at": "2026-11-25T11:40",
+     "round": "小組賽 第3組",
+     "opponent": "勇源新北高中A",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G3-7-9",
+     "at": "2026-11-25T15:40",
+     "round": "小組賽 第3組",
+     "opponent": "西松高中B",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 78,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-G4-10-11",
+     "at": "2026-11-24T11:40",
+     "round": "小組賽 第4組",
+     "opponent": "合庫新莊B",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G4-10-12",
+     "at": "2026-11-25T11:40",
+     "round": "小組賽 第4組",
+     "opponent": "勇源新北高中B",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G4-10-13",
+     "at": "2026-11-25T15:40",
+     "round": "小組賽 第4組",
+     "opponent": "西松高中A",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 79,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-G4-12-13",
+     "at": "2026-11-24T11:40",
+     "round": "小組賽 第4組",
+     "opponent": "勇源新北高中B",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G4-11-13",
+     "at": "2026-11-25T11:40",
+     "round": "小組賽 第4組",
+     "opponent": "合庫新莊B",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G4-10-13",
+     "at": "2026-11-25T15:40",
+     "round": "小組賽 第4組",
+     "opponent": "合庫惠文高中",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 80,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-G4-10-11",
+     "at": "2026-11-24T11:40",
+     "round": "小組賽 第4組",
+     "opponent": "合庫惠文高中",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G4-11-13",
+     "at": "2026-11-25T11:40",
+     "round": "小組賽 第4組",
+     "opponent": "西松高中A",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G4-11-12",
+     "at": "2026-11-25T15:40",
+     "round": "小組賽 第4組",
+     "opponent": "勇源新北高中B",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 81,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-G4-12-13",
+     "at": "2026-11-24T11:40",
+     "round": "小組賽 第4組",
+     "opponent": "西松高中A",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G4-10-12",
+     "at": "2026-11-25T11:40",
+     "round": "小組賽 第4組",
+     "opponent": "合庫惠文高中",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G4-11-12",
+     "at": "2026-11-25T15:40",
+     "round": "小組賽 第4組",
+     "opponent": "合庫新莊B",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 82,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-G5-14-15",
+     "at": "2026-11-24T11:40",
+     "round": "小組賽 第5組",
+     "opponent": "亞柏日香竹山",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G5-14-16",
+     "at": "2026-11-25T15:40",
+     "round": "小組賽 第5組",
+     "opponent": "土銀南崁高中",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 83,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-G5-14-15",
+     "at": "2026-11-24T11:40",
+     "round": "小組賽 第5組",
+     "opponent": "土銀斗南高中",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G5-15-16",
+     "at": "2026-11-25T11:40",
+     "round": "小組賽 第5組",
+     "opponent": "土銀南崁高中",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 84,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-G5-15-16",
+     "at": "2026-11-25T11:40",
+     "round": "小組賽 第5組",
+     "opponent": "亞柏日香竹山",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G5-14-16",
+     "at": "2026-11-25T15:40",
+     "round": "小組賽 第5組",
+     "opponent": "土銀斗南高中",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 85,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-G6-17-18",
+     "at": "2026-11-24T11:40",
+     "round": "小組賽 第6組",
+     "opponent": "台電后綜",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G6-17-19",
+     "at": "2026-11-25T15:40",
+     "round": "小組賽 第6組",
+     "opponent": "合庫新莊A",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 86,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-G6-17-18",
+     "at": "2026-11-24T11:40",
+     "round": "小組賽 第6組",
+     "opponent": "勇源合庫基中B",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G6-18-19",
+     "at": "2026-11-25T11:40",
+     "round": "小組賽 第6組",
+     "opponent": "合庫新莊A",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 87,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-G6-18-19",
+     "at": "2026-11-25T11:40",
+     "round": "小組賽 第6組",
+     "opponent": "台電后綜",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "高女團-G6-17-19",
+     "at": "2026-11-25T15:40",
+     "round": "小組賽 第6組",
+     "opponent": "勇源合庫基中B",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 88,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-M8",
+     "at": "2026-11-26T12:50",
+     "round": "會內賽 八強賽 #8",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 89,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-M1",
+     "at": "2026-11-26T09:00",
+     "round": "會內賽 16強賽 #1",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 90,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-M2",
+     "at": "2026-11-26T09:00",
+     "round": "會內賽 16強賽 #2",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 91,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-M3",
+     "at": "2026-11-26T09:00",
+     "round": "會內賽 16強賽 #3",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 92,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-M4",
+     "at": "2026-11-26T09:00",
+     "round": "會內賽 16強賽 #4",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 93,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-M5",
+     "at": "2026-11-26T09:00",
+     "round": "會內賽 16強賽 #5",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 94,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-M6",
+     "at": "2026-11-26T09:00",
+     "round": "會內賽 16強賽 #6",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 95,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "高女團-M7",
+     "at": "2026-11-26T09:00",
+     "round": "會內賽 16強賽 #7",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 96,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G1-1-2",
+     "at": "2026-11-21T10:00",
+     "round": "小組賽 第1組",
+     "opponent": "大灣國中",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G1-1-3",
+     "at": "2026-11-23T09:00",
+     "round": "小組賽 第1組",
+     "opponent": "亞柏江翠國中B",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 97,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G1-1-2",
+     "at": "2026-11-21T10:00",
+     "round": "小組賽 第1組",
+     "opponent": "勇源西湖 A",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G1-2-3",
+     "at": "2026-11-22T10:00",
+     "round": "小組賽 第1組",
+     "opponent": "亞柏江翠國中B",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 98,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G1-2-3",
+     "at": "2026-11-22T10:00",
+     "round": "小組賽 第1組",
+     "opponent": "大灣國中",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G1-1-3",
+     "at": "2026-11-23T09:00",
+     "round": "小組賽 第1組",
+     "opponent": "勇源西湖 A",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 99,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G2-4-5",
+     "at": "2026-11-21T10:00",
+     "round": "小組賽 第2組",
+     "opponent": "台電桃市中壢B",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G2-4-6",
+     "at": "2026-11-23T09:00",
+     "round": "小組賽 第2組",
+     "opponent": "興達竹崎高中A",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 100,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G2-4-5",
+     "at": "2026-11-21T10:00",
+     "round": "小組賽 第2組",
+     "opponent": "鼎金國中A",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G2-5-6",
+     "at": "2026-11-22T10:00",
+     "round": "小組賽 第2組",
+     "opponent": "興達竹崎高中A",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 101,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G2-5-6",
+     "at": "2026-11-22T10:00",
+     "round": "小組賽 第2組",
+     "opponent": "台電桃市中壢B",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G2-4-6",
+     "at": "2026-11-23T09:00",
+     "round": "小組賽 第2組",
+     "opponent": "鼎金國中A",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 102,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G3-7-8",
+     "at": "2026-11-21T10:00",
+     "round": "小組賽 第3組",
+     "opponent": "國風國中",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G3-7-9",
+     "at": "2026-11-23T09:00",
+     "round": "小組賽 第3組",
+     "opponent": "觀音高中B",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 103,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G3-7-8",
+     "at": "2026-11-21T10:00",
+     "round": "小組賽 第3組",
+     "opponent": "亞柏英明國中D",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G3-8-9",
+     "at": "2026-11-22T10:00",
+     "round": "小組賽 第3組",
+     "opponent": "觀音高中B",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 104,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G3-8-9",
+     "at": "2026-11-22T10:00",
+     "round": "小組賽 第3組",
+     "opponent": "國風國中",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G3-7-9",
+     "at": "2026-11-23T09:00",
+     "round": "小組賽 第3組",
+     "opponent": "亞柏英明國中D",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 105,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G4-10-11",
+     "at": "2026-11-21T10:00",
+     "round": "小組賽 第4組",
+     "opponent": "新竹市立光華國中A",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G4-10-12",
+     "at": "2026-11-23T09:00",
+     "round": "小組賽 第4組",
+     "opponent": "嘉義市北興國中白",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 106,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G4-10-11",
+     "at": "2026-11-21T10:00",
+     "round": "小組賽 第4組",
+     "opponent": "土銀西螺國中B",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G4-11-12",
+     "at": "2026-11-22T10:00",
+     "round": "小組賽 第4組",
+     "opponent": "嘉義市北興國中白",
+     "court": "第9場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 107,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G4-11-12",
+     "at": "2026-11-22T10:00",
+     "round": "小組賽 第4組",
+     "opponent": "新竹市立光華國中A",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G4-10-12",
+     "at": "2026-11-23T09:00",
+     "round": "小組賽 第4組",
+     "opponent": "土銀西螺國中B",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 108,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G5-13-14",
+     "at": "2026-11-21T10:00",
+     "round": "小組賽 第5組",
+     "opponent": "南投延和國中",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G5-13-15",
+     "at": "2026-11-23T09:00",
+     "round": "小組賽 第5組",
+     "opponent": "屏東縣立枋寮高中",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 109,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G5-13-14",
+     "at": "2026-11-21T10:00",
+     "round": "小組賽 第5組",
+     "opponent": "亞柏仁德國中A",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G5-14-15",
+     "at": "2026-11-22T10:00",
+     "round": "小組賽 第5組",
+     "opponent": "屏東縣立枋寮高中",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 110,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G5-14-15",
+     "at": "2026-11-22T10:00",
+     "round": "小組賽 第5組",
+     "opponent": "南投延和國中",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G5-13-15",
+     "at": "2026-11-23T09:00",
+     "round": "小組賽 第5組",
+     "opponent": "亞柏仁德國中A",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 111,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G6-16-17",
+     "at": "2026-11-21T11:20",
+     "round": "小組賽 第6組",
+     "opponent": "士林國中(林)",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G6-16-18",
+     "at": "2026-11-23T09:00",
+     "round": "小組賽 第6組",
+     "opponent": "土銀尼克萬和國中S",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 112,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G6-16-17",
+     "at": "2026-11-21T11:20",
+     "round": "小組賽 第6組",
+     "opponent": "新化國中A",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G6-17-18",
+     "at": "2026-11-22T11:20",
+     "round": "小組賽 第6組",
+     "opponent": "土銀尼克萬和國中S",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 113,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G6-17-18",
+     "at": "2026-11-22T11:20",
+     "round": "小組賽 第6組",
+     "opponent": "士林國中(林)",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G6-16-18",
+     "at": "2026-11-23T09:00",
+     "round": "小組賽 第6組",
+     "opponent": "新化國中A",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 114,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G7-19-20",
+     "at": "2026-11-21T11:20",
+     "round": "小組賽 第7組",
+     "opponent": "士林國中(士)",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G7-19-21",
+     "at": "2026-11-23T09:00",
+     "round": "小組賽 第7組",
+     "opponent": "南市新興國中",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 115,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G7-19-20",
+     "at": "2026-11-21T11:20",
+     "round": "小組賽 第7組",
+     "opponent": "勇源新北三和Y",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G7-20-21",
+     "at": "2026-11-22T11:20",
+     "round": "小組賽 第7組",
+     "opponent": "南市新興國中",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 116,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G7-20-21",
+     "at": "2026-11-22T11:20",
+     "round": "小組賽 第7組",
+     "opponent": "士林國中(士)",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G7-19-21",
+     "at": "2026-11-23T09:00",
+     "round": "小組賽 第7組",
+     "opponent": "勇源新北三和Y",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 117,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G8-22-23",
+     "at": "2026-11-21T11:20",
+     "round": "小組賽 第8組",
+     "opponent": "後甲國中藍",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G8-22-24",
+     "at": "2026-11-23T09:00",
+     "round": "小組賽 第8組",
+     "opponent": "亞柏江翠國中C",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 118,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G8-22-23",
+     "at": "2026-11-21T11:20",
+     "round": "小組賽 第8組",
+     "opponent": "澳根尼協晟五中B",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G8-23-24",
+     "at": "2026-11-22T11:20",
+     "round": "小組賽 第8組",
+     "opponent": "亞柏江翠國中C",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 119,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G8-23-24",
+     "at": "2026-11-22T11:20",
+     "round": "小組賽 第8組",
+     "opponent": "後甲國中藍",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G8-22-24",
+     "at": "2026-11-23T09:00",
+     "round": "小組賽 第8組",
+     "opponent": "澳根尼協晟五中B",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 120,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G9-25-26",
+     "at": "2026-11-21T11:20",
+     "round": "小組賽 第9組",
+     "opponent": "屏東縣萬巒國中B",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G9-25-27",
+     "at": "2026-11-23T09:00",
+     "round": "小組賽 第9組",
+     "opponent": "勇源博愛紅",
+     "court": "第9場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 121,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G9-25-26",
+     "at": "2026-11-21T11:20",
+     "round": "小組賽 第9組",
+     "opponent": "合庫北市中山紅",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G9-26-27",
+     "at": "2026-11-22T11:20",
+     "round": "小組賽 第9組",
+     "opponent": "勇源博愛紅",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 122,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G9-26-27",
+     "at": "2026-11-22T11:20",
+     "round": "小組賽 第9組",
+     "opponent": "屏東縣萬巒國中B",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G9-25-27",
+     "at": "2026-11-23T09:00",
+     "round": "小組賽 第9組",
+     "opponent": "合庫北市中山紅",
+     "court": "第9場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 123,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G10-28-29",
+     "at": "2026-11-21T11:20",
+     "round": "小組賽 第10組",
+     "opponent": "頭前國中B",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G10-28-30",
+     "at": "2026-11-23T09:00",
+     "round": "小組賽 第10組",
+     "opponent": "新竹市立光華國中B",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 124,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G10-28-29",
+     "at": "2026-11-21T11:20",
+     "round": "小組賽 第10組",
+     "opponent": "勇源西湖 B",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G10-29-30",
+     "at": "2026-11-22T11:20",
+     "round": "小組賽 第10組",
+     "opponent": "新竹市立光華國中B",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 125,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G10-29-30",
+     "at": "2026-11-22T11:20",
+     "round": "小組賽 第10組",
+     "opponent": "頭前國中B",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G10-28-30",
+     "at": "2026-11-23T09:00",
+     "round": "小組賽 第10組",
+     "opponent": "勇源西湖 B",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 126,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G11-31-32",
+     "at": "2026-11-21T11:20",
+     "round": "小組賽 第11組",
+     "opponent": "亞柏仁德國中B",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G11-31-33",
+     "at": "2026-11-23T10:00",
+     "round": "小組賽 第11組",
+     "opponent": "龍山國中B",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 127,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G11-31-32",
+     "at": "2026-11-21T11:20",
+     "round": "小組賽 第11組",
+     "opponent": "鼎金國中B",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G11-32-33",
+     "at": "2026-11-22T11:20",
+     "round": "小組賽 第11組",
+     "opponent": "龍山國中B",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 128,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G11-32-33",
+     "at": "2026-11-22T11:20",
+     "round": "小組賽 第11組",
+     "opponent": "亞柏仁德國中B",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G11-31-33",
+     "at": "2026-11-23T10:00",
+     "round": "小組賽 第11組",
+     "opponent": "鼎金國中B",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 129,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G12-34-35",
+     "at": "2026-11-21T11:20",
+     "round": "小組賽 第12組",
+     "opponent": "台電新北安溪-溪",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G12-34-36",
+     "at": "2026-11-23T10:00",
+     "round": "小組賽 第12組",
+     "opponent": "左營國中",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 130,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G12-34-35",
+     "at": "2026-11-21T11:20",
+     "round": "小組賽 第12組",
+     "opponent": "新化國中B",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G12-35-36",
+     "at": "2026-11-22T11:20",
+     "round": "小組賽 第12組",
+     "opponent": "左營國中",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 131,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G12-35-36",
+     "at": "2026-11-22T11:20",
+     "round": "小組賽 第12組",
+     "opponent": "台電新北安溪-溪",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G12-34-36",
+     "at": "2026-11-23T10:00",
+     "round": "小組賽 第12組",
+     "opponent": "新化國中B",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 132,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G13-37-38",
+     "at": "2026-11-21T11:20",
+     "round": "小組賽 第13組",
+     "opponent": "東芳田中高中C",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G13-37-39",
+     "at": "2026-11-23T10:00",
+     "round": "小組賽 第13組",
+     "opponent": "日香營北A",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 133,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G13-37-38",
+     "at": "2026-11-21T11:20",
+     "round": "小組賽 第13組",
+     "opponent": "屏東縣大同高中A",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G13-38-39",
+     "at": "2026-11-22T11:20",
+     "round": "小組賽 第13組",
+     "opponent": "日香營北A",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 134,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G13-38-39",
+     "at": "2026-11-22T11:20",
+     "round": "小組賽 第13組",
+     "opponent": "東芳田中高中C",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G13-37-39",
+     "at": "2026-11-23T10:00",
+     "round": "小組賽 第13組",
+     "opponent": "屏東縣大同高中A",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 135,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G14-40-41",
+     "at": "2026-11-21T11:20",
+     "round": "小組賽 第14組",
+     "opponent": "林口國中",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G14-40-42",
+     "at": "2026-11-23T10:00",
+     "round": "小組賽 第14組",
+     "opponent": "中華國中",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 136,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G14-40-41",
+     "at": "2026-11-21T11:20",
+     "round": "小組賽 第14組",
+     "opponent": "桃園市立瑞坪國中",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G14-41-42",
+     "at": "2026-11-22T11:20",
+     "round": "小組賽 第14組",
+     "opponent": "中華國中",
+     "court": "第9場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 137,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G14-41-42",
+     "at": "2026-11-22T11:20",
+     "round": "小組賽 第14組",
+     "opponent": "林口國中",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G14-40-42",
+     "at": "2026-11-23T10:00",
+     "round": "小組賽 第14組",
+     "opponent": "桃園市立瑞坪國中",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 138,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G15-43-44",
+     "at": "2026-11-21T11:20",
+     "round": "小組賽 第15組",
+     "opponent": "力積電竹東國中A",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G15-43-45",
+     "at": "2026-11-23T10:00",
+     "round": "小組賽 第15組",
+     "opponent": "合庫北市中山黃",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 139,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G15-43-44",
+     "at": "2026-11-21T11:20",
+     "round": "小組賽 第15組",
+     "opponent": "龍山國中A",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G15-44-45",
+     "at": "2026-11-22T11:20",
+     "round": "小組賽 第15組",
+     "opponent": "合庫北市中山黃",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 140,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G15-44-45",
+     "at": "2026-11-22T11:20",
+     "round": "小組賽 第15組",
+     "opponent": "力積電竹東國中A",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G15-43-45",
+     "at": "2026-11-23T10:00",
+     "round": "小組賽 第15組",
+     "opponent": "龍山國中A",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 141,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G16-46-47",
+     "at": "2026-11-21T12:40",
+     "round": "小組賽 第16組",
+     "opponent": "台電成淵",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G16-46-48",
+     "at": "2026-11-23T10:00",
+     "round": "小組賽 第16組",
+     "opponent": "合庫飛樂豐原B",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 142,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G16-46-47",
+     "at": "2026-11-21T12:40",
+     "round": "小組賽 第16組",
+     "opponent": "亞柏英明國中F",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G16-47-48",
+     "at": "2026-11-22T12:40",
+     "round": "小組賽 第16組",
+     "opponent": "合庫飛樂豐原B",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 143,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G16-47-48",
+     "at": "2026-11-22T12:40",
+     "round": "小組賽 第16組",
+     "opponent": "台電成淵",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G16-46-48",
+     "at": "2026-11-23T10:00",
+     "round": "小組賽 第16組",
+     "opponent": "亞柏英明國中F",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 144,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G17-49-50",
+     "at": "2026-11-21T12:40",
+     "round": "小組賽 第17組",
+     "opponent": "頭前國中C",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G17-49-51",
+     "at": "2026-11-23T10:00",
+     "round": "小組賽 第17組",
+     "opponent": "合庫中市大墩藍",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 145,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G17-49-50",
+     "at": "2026-11-21T12:40",
+     "round": "小組賽 第17組",
+     "opponent": "宏正新北青山國中小",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G17-50-51",
+     "at": "2026-11-22T12:40",
+     "round": "小組賽 第17組",
+     "opponent": "合庫中市大墩藍",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 146,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G17-50-51",
+     "at": "2026-11-22T12:40",
+     "round": "小組賽 第17組",
+     "opponent": "頭前國中C",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G17-49-51",
+     "at": "2026-11-23T10:00",
+     "round": "小組賽 第17組",
+     "opponent": "宏正新北青山國中小",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 147,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G18-52-53",
+     "at": "2026-11-21T12:40",
+     "round": "小組賽 第18組",
+     "opponent": "彰興國中B",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G18-52-54",
+     "at": "2026-11-22T12:40",
+     "round": "小組賽 第18組",
+     "opponent": "波力興華中學",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G18-52-55",
+     "at": "2026-11-23T10:00",
+     "round": "小組賽 第18組",
+     "opponent": "花崗國中",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 148,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G18-54-55",
+     "at": "2026-11-21T12:40",
+     "round": "小組賽 第18組",
+     "opponent": "波力興華中學",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G18-53-55",
+     "at": "2026-11-22T12:40",
+     "round": "小組賽 第18組",
+     "opponent": "彰興國中B",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G18-52-55",
+     "at": "2026-11-23T10:00",
+     "round": "小組賽 第18組",
+     "opponent": "大灣高中B",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 149,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G18-52-53",
+     "at": "2026-11-21T12:40",
+     "round": "小組賽 第18組",
+     "opponent": "大灣高中B",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G18-53-55",
+     "at": "2026-11-22T12:40",
+     "round": "小組賽 第18組",
+     "opponent": "花崗國中",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G18-53-54",
+     "at": "2026-11-23T10:00",
+     "round": "小組賽 第18組",
+     "opponent": "波力興華中學",
+     "court": "第9場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 150,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G18-54-55",
+     "at": "2026-11-21T12:40",
+     "round": "小組賽 第18組",
+     "opponent": "花崗國中",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G18-52-54",
+     "at": "2026-11-22T12:40",
+     "round": "小組賽 第18組",
+     "opponent": "大灣高中B",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G18-53-54",
+     "at": "2026-11-23T10:00",
+     "round": "小組賽 第18組",
+     "opponent": "彰興國中B",
+     "court": "第9場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 151,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G19-56-57",
+     "at": "2026-11-21T12:40",
+     "round": "小組賽 第19組",
+     "opponent": "西苑合庫B",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G19-56-58",
+     "at": "2026-11-22T12:40",
+     "round": "小組賽 第19組",
+     "opponent": "羅東國中A",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G19-56-59",
+     "at": "2026-11-23T10:00",
+     "round": "小組賽 第19組",
+     "opponent": "彰興國中A",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 152,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G19-58-59",
+     "at": "2026-11-21T12:40",
+     "round": "小組賽 第19組",
+     "opponent": "羅東國中A",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G19-57-59",
+     "at": "2026-11-22T12:40",
+     "round": "小組賽 第19組",
+     "opponent": "西苑合庫B",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G19-56-59",
+     "at": "2026-11-23T10:00",
+     "round": "小組賽 第19組",
+     "opponent": "嘉義市北興國中藍",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 153,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G19-56-57",
+     "at": "2026-11-21T12:40",
+     "round": "小組賽 第19組",
+     "opponent": "嘉義市北興國中藍",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G19-57-59",
+     "at": "2026-11-22T12:40",
+     "round": "小組賽 第19組",
+     "opponent": "彰興國中A",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G19-57-58",
+     "at": "2026-11-23T11:20",
+     "round": "小組賽 第19組",
+     "opponent": "羅東國中A",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 154,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G19-58-59",
+     "at": "2026-11-21T12:40",
+     "round": "小組賽 第19組",
+     "opponent": "彰興國中A",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G19-56-58",
+     "at": "2026-11-22T12:40",
+     "round": "小組賽 第19組",
+     "opponent": "嘉義市北興國中藍",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G19-57-58",
+     "at": "2026-11-23T11:20",
+     "round": "小組賽 第19組",
+     "opponent": "西苑合庫B",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 155,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G20-60-61",
+     "at": "2026-11-21T12:40",
+     "round": "小組賽 第20組",
+     "opponent": "鼎金國中C",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G20-60-62",
+     "at": "2026-11-23T11:20",
+     "round": "小組賽 第20組",
+     "opponent": "興達竹崎高中B",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 156,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G20-60-61",
+     "at": "2026-11-21T12:40",
+     "round": "小組賽 第20組",
+     "opponent": "東芳田中高中A",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G20-61-62",
+     "at": "2026-11-22T12:40",
+     "round": "小組賽 第20組",
+     "opponent": "興達竹崎高中B",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 157,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G20-61-62",
+     "at": "2026-11-22T12:40",
+     "round": "小組賽 第20組",
+     "opponent": "鼎金國中C",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G20-60-62",
+     "at": "2026-11-23T11:20",
+     "round": "小組賽 第20組",
+     "opponent": "東芳田中高中A",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 158,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G21-63-64",
+     "at": "2026-11-21T12:40",
+     "round": "小組賽 第21組",
+     "opponent": "合庫飛樂豐原D",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G21-63-65",
+     "at": "2026-11-23T11:20",
+     "round": "小組賽 第21組",
+     "opponent": "土銀大毅光明B",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 159,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G21-63-64",
+     "at": "2026-11-21T12:40",
+     "round": "小組賽 第21組",
+     "opponent": "亞柏銀冠三民",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G21-64-65",
+     "at": "2026-11-22T12:40",
+     "round": "小組賽 第21組",
+     "opponent": "土銀大毅光明B",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 160,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G21-64-65",
+     "at": "2026-11-22T12:40",
+     "round": "小組賽 第21組",
+     "opponent": "合庫飛樂豐原D",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G21-63-65",
+     "at": "2026-11-23T11:20",
+     "round": "小組賽 第21組",
+     "opponent": "亞柏銀冠三民",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 161,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G22-66-67",
+     "at": "2026-11-21T12:40",
+     "round": "小組賽 第22組",
+     "opponent": "勇源西湖 C",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G22-66-68",
+     "at": "2026-11-23T11:20",
+     "round": "小組賽 第22組",
+     "opponent": "後甲國中白",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 162,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G22-66-67",
+     "at": "2026-11-21T12:40",
+     "round": "小組賽 第22組",
+     "opponent": "合庫中市大墩白",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G22-67-68",
+     "at": "2026-11-22T12:40",
+     "round": "小組賽 第22組",
+     "opponent": "後甲國中白",
+     "court": "第9場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 163,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G22-67-68",
+     "at": "2026-11-22T12:40",
+     "round": "小組賽 第22組",
+     "opponent": "勇源西湖 C",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G22-66-68",
+     "at": "2026-11-23T11:20",
+     "round": "小組賽 第22組",
+     "opponent": "合庫中市大墩白",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 164,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G23-69-70",
+     "at": "2026-11-21T12:40",
+     "round": "小組賽 第23組",
+     "opponent": "勇源新北三和W",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G23-69-71",
+     "at": "2026-11-23T11:20",
+     "round": "小組賽 第23組",
+     "opponent": "合庫飛樂豐原C",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 165,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G23-69-70",
+     "at": "2026-11-21T12:40",
+     "round": "小組賽 第23組",
+     "opponent": "台電新北安溪-安",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G23-70-71",
+     "at": "2026-11-22T12:40",
+     "round": "小組賽 第23組",
+     "opponent": "合庫飛樂豐原C",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 166,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G23-70-71",
+     "at": "2026-11-22T12:40",
+     "round": "小組賽 第23組",
+     "opponent": "勇源新北三和W",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G23-69-71",
+     "at": "2026-11-23T11:20",
+     "round": "小組賽 第23組",
+     "opponent": "台電新北安溪-安",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 167,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G24-72-73",
+     "at": "2026-11-21T14:00",
+     "round": "小組賽 第24組",
+     "opponent": "宜蘭縣立員山國中",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G24-72-74",
+     "at": "2026-11-23T11:20",
+     "round": "小組賽 第24組",
+     "opponent": "澳根尼協晟五中A",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 168,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G24-72-73",
+     "at": "2026-11-21T14:00",
+     "round": "小組賽 第24組",
+     "opponent": "勇源博愛綠",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G24-73-74",
+     "at": "2026-11-22T14:00",
+     "round": "小組賽 第24組",
+     "opponent": "澳根尼協晟五中A",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 169,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G24-73-74",
+     "at": "2026-11-22T14:00",
+     "round": "小組賽 第24組",
+     "opponent": "宜蘭縣立員山國中",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G24-72-74",
+     "at": "2026-11-23T11:20",
+     "round": "小組賽 第24組",
+     "opponent": "勇源博愛綠",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 170,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G25-75-76",
+     "at": "2026-11-21T14:00",
+     "round": "小組賽 第25組",
+     "opponent": "竹南國中-竹",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G25-75-77",
+     "at": "2026-11-23T11:20",
+     "round": "小組賽 第25組",
+     "opponent": "東芳田中高中B",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 171,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G25-75-76",
+     "at": "2026-11-21T14:00",
+     "round": "小組賽 第25組",
+     "opponent": "屏東縣大同高中B",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G25-76-77",
+     "at": "2026-11-22T14:00",
+     "round": "小組賽 第25組",
+     "opponent": "東芳田中高中B",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 172,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G25-76-77",
+     "at": "2026-11-22T14:00",
+     "round": "小組賽 第25組",
+     "opponent": "竹南國中-竹",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G25-75-77",
+     "at": "2026-11-23T11:20",
+     "round": "小組賽 第25組",
+     "opponent": "屏東縣大同高中B",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 173,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G26-78-79",
+     "at": "2026-11-21T14:00",
+     "round": "小組賽 第26組",
+     "opponent": "力積電竹東國中C",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G26-78-80",
+     "at": "2026-11-23T11:20",
+     "round": "小組賽 第26組",
+     "opponent": "日香營北C",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 174,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G26-78-79",
+     "at": "2026-11-21T14:00",
+     "round": "小組賽 第26組",
+     "opponent": "頭前國中A",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G26-79-80",
+     "at": "2026-11-22T14:00",
+     "round": "小組賽 第26組",
+     "opponent": "日香營北C",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 175,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G26-79-80",
+     "at": "2026-11-22T14:00",
+     "round": "小組賽 第26組",
+     "opponent": "力積電竹東國中C",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G26-78-80",
+     "at": "2026-11-23T11:20",
+     "round": "小組賽 第26組",
+     "opponent": "頭前國中A",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 176,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G27-81-82",
+     "at": "2026-11-21T14:00",
+     "round": "小組賽 第27組",
+     "opponent": "勇源西湖 D",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G27-81-83",
+     "at": "2026-11-23T11:20",
+     "round": "小組賽 第27組",
+     "opponent": "東港高中",
+     "court": "第9場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 177,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G27-81-82",
+     "at": "2026-11-21T14:00",
+     "round": "小組賽 第27組",
+     "opponent": "羅東國中D",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G27-82-83",
+     "at": "2026-11-22T14:00",
+     "round": "小組賽 第27組",
+     "opponent": "東港高中",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 178,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G27-82-83",
+     "at": "2026-11-22T14:00",
+     "round": "小組賽 第27組",
+     "opponent": "勇源西湖 D",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G27-81-83",
+     "at": "2026-11-23T11:20",
+     "round": "小組賽 第27組",
+     "opponent": "羅東國中D",
+     "court": "第9場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 179,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G28-84-85",
+     "at": "2026-11-21T14:00",
+     "round": "小組賽 第28組",
+     "opponent": "勇源西湖 E",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G28-84-86",
+     "at": "2026-11-23T11:20",
+     "round": "小組賽 第28組",
+     "opponent": "西苑合庫A",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 180,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G28-84-85",
+     "at": "2026-11-21T14:00",
+     "round": "小組賽 第28組",
+     "opponent": "勇源博愛黃",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G28-85-86",
+     "at": "2026-11-22T14:00",
+     "round": "小組賽 第28組",
+     "opponent": "西苑合庫A",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 181,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G28-85-86",
+     "at": "2026-11-22T14:00",
+     "round": "小組賽 第28組",
+     "opponent": "勇源西湖 E",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G28-84-86",
+     "at": "2026-11-23T11:20",
+     "round": "小組賽 第28組",
+     "opponent": "勇源博愛黃",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 182,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G29-87-88",
+     "at": "2026-11-21T14:00",
+     "round": "小組賽 第29組",
+     "opponent": "後甲國中",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G29-87-89",
+     "at": "2026-11-23T12:40",
+     "round": "小組賽 第29組",
+     "opponent": "屏東縣萬巒國中A",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 183,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G29-87-88",
+     "at": "2026-11-21T14:00",
+     "round": "小組賽 第29組",
+     "opponent": "南市李寧復興",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G29-88-89",
+     "at": "2026-11-22T14:00",
+     "round": "小組賽 第29組",
+     "opponent": "屏東縣萬巒國中A",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 184,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G29-88-89",
+     "at": "2026-11-22T14:00",
+     "round": "小組賽 第29組",
+     "opponent": "後甲國中",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G29-87-89",
+     "at": "2026-11-23T12:40",
+     "round": "小組賽 第29組",
+     "opponent": "南市李寧復興",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 185,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G30-90-91",
+     "at": "2026-11-21T14:00",
+     "round": "小組賽 第30組",
+     "opponent": "員林國中A",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G30-90-92",
+     "at": "2026-11-23T12:40",
+     "round": "小組賽 第30組",
+     "opponent": "新化國中C",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 186,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G30-90-91",
+     "at": "2026-11-21T14:00",
+     "round": "小組賽 第30組",
+     "opponent": "羅東國中B",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G30-91-92",
+     "at": "2026-11-22T14:00",
+     "round": "小組賽 第30組",
+     "opponent": "新化國中C",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 187,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G30-91-92",
+     "at": "2026-11-22T14:00",
+     "round": "小組賽 第30組",
+     "opponent": "員林國中A",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G30-90-92",
+     "at": "2026-11-23T12:40",
+     "round": "小組賽 第30組",
+     "opponent": "羅東國中B",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 188,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G31-93-94",
+     "at": "2026-11-21T14:00",
+     "round": "小組賽 第31組",
+     "opponent": "土銀尼克萬和國中B",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G31-93-95",
+     "at": "2026-11-23T12:40",
+     "round": "小組賽 第31組",
+     "opponent": "觀音高中A",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 189,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G31-93-94",
+     "at": "2026-11-21T14:00",
+     "round": "小組賽 第31組",
+     "opponent": "亞柏仁德國中C",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G31-94-95",
+     "at": "2026-11-22T14:00",
+     "round": "小組賽 第31組",
+     "opponent": "觀音高中A",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 190,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G31-94-95",
+     "at": "2026-11-22T14:00",
+     "round": "小組賽 第31組",
+     "opponent": "土銀尼克萬和國中B",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G31-93-95",
+     "at": "2026-11-23T12:40",
+     "round": "小組賽 第31組",
+     "opponent": "亞柏仁德國中C",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 191,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G32-96-97",
+     "at": "2026-11-21T14:00",
+     "round": "小組賽 第32組",
+     "opponent": "勇源新北三和K",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G32-96-98",
+     "at": "2026-11-23T12:40",
+     "round": "小組賽 第32組",
+     "opponent": "亞柏英明國中B",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 192,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G32-96-97",
+     "at": "2026-11-21T14:00",
+     "round": "小組賽 第32組",
+     "opponent": "羅東國中C",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G32-97-98",
+     "at": "2026-11-22T14:00",
+     "round": "小組賽 第32組",
+     "opponent": "亞柏英明國中B",
+     "court": "第9場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 193,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G32-97-98",
+     "at": "2026-11-22T14:00",
+     "round": "小組賽 第32組",
+     "opponent": "勇源新北三和K",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G32-96-98",
+     "at": "2026-11-23T12:40",
+     "round": "小組賽 第32組",
+     "opponent": "羅東國中C",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 194,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G33-99-100",
+     "at": "2026-11-21T14:00",
+     "round": "小組賽 第33組",
+     "opponent": "宜昌國中",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G33-99-101",
+     "at": "2026-11-23T12:40",
+     "round": "小組賽 第33組",
+     "opponent": "亞柏英明國中E",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 195,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G33-99-100",
+     "at": "2026-11-21T14:00",
+     "round": "小組賽 第33組",
+     "opponent": "土銀大毅光明C",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G33-100-101",
+     "at": "2026-11-22T14:00",
+     "round": "小組賽 第33組",
+     "opponent": "亞柏英明國中E",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 196,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G33-100-101",
+     "at": "2026-11-22T14:00",
+     "round": "小組賽 第33組",
+     "opponent": "宜昌國中",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G33-99-101",
+     "at": "2026-11-23T12:40",
+     "round": "小組賽 第33組",
+     "opponent": "土銀大毅光明C",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 197,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G34-102-103",
+     "at": "2026-11-21T15:20",
+     "round": "小組賽 第34組",
+     "opponent": "力積電竹東國中B",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G34-102-104",
+     "at": "2026-11-23T12:40",
+     "round": "小組賽 第34組",
+     "opponent": "台電桃市中壢A",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 198,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G34-102-103",
+     "at": "2026-11-21T15:20",
+     "round": "小組賽 第34組",
+     "opponent": "竹南國中-南",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G34-103-104",
+     "at": "2026-11-22T15:20",
+     "round": "小組賽 第34組",
+     "opponent": "台電桃市中壢A",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 199,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G34-103-104",
+     "at": "2026-11-22T15:20",
+     "round": "小組賽 第34組",
+     "opponent": "力積電竹東國中B",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G34-102-104",
+     "at": "2026-11-23T12:40",
+     "round": "小組賽 第34組",
+     "opponent": "竹南國中-南",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 200,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G35-105-106",
+     "at": "2026-11-21T15:20",
+     "round": "小組賽 第35組",
+     "opponent": "勇源新北三和(P)",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G35-105-107",
+     "at": "2026-11-23T12:40",
+     "round": "小組賽 第35組",
+     "opponent": "四育國中",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 201,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G35-105-106",
+     "at": "2026-11-21T15:20",
+     "round": "小組賽 第35組",
+     "opponent": "日香營北B",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G35-106-107",
+     "at": "2026-11-22T15:20",
+     "round": "小組賽 第35組",
+     "opponent": "四育國中",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 202,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G35-106-107",
+     "at": "2026-11-22T15:20",
+     "round": "小組賽 第35組",
+     "opponent": "勇源新北三和(P)",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G35-105-107",
+     "at": "2026-11-23T12:40",
+     "round": "小組賽 第35組",
+     "opponent": "日香營北B",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 203,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G36-108-109",
+     "at": "2026-11-21T15:20",
+     "round": "小組賽 第36組",
+     "opponent": "合庫飛樂豐原A",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G36-108-110",
+     "at": "2026-11-23T12:40",
+     "round": "小組賽 第36組",
+     "opponent": "亞柏英明國中C",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 204,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G36-108-109",
+     "at": "2026-11-21T15:20",
+     "round": "小組賽 第36組",
+     "opponent": "員林國中B",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G36-109-110",
+     "at": "2026-11-22T15:20",
+     "round": "小組賽 第36組",
+     "opponent": "亞柏英明國中C",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 205,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-G36-109-110",
+     "at": "2026-11-22T15:20",
+     "round": "小組賽 第36組",
+     "opponent": "合庫飛樂豐原A",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國男團-G36-108-110",
+     "at": "2026-11-23T12:40",
+     "round": "小組賽 第36組",
+     "opponent": "員林國中B",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 206,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-M15",
+     "at": "2026-11-24T15:40",
+     "round": "會內賽 第1輪 #15",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 207,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-M17",
+     "at": "2026-11-24T15:40",
+     "round": "會內賽 第2輪 #17",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 208,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-M19",
+     "at": "2026-11-24T15:40",
+     "round": "會內賽 第2輪 #19",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 209,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-M21",
+     "at": "2026-11-24T15:40",
+     "round": "會內賽 第2輪 #21",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 210,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-M24",
+     "at": "2026-11-24T15:40",
+     "round": "會內賽 第2輪 #24",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 211,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-M26",
+     "at": "2026-11-24T16:50",
+     "round": "會內賽 第2輪 #26",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 212,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-M28",
+     "at": "2026-11-24T16:50",
+     "round": "會內賽 第2輪 #28",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 213,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國男團-M30",
+     "at": "2026-11-24T16:50",
+     "round": "會內賽 第1輪 #30",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 214,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G1-1-2",
+     "at": "2026-11-21T09:00",
+     "round": "小組賽 第1組",
+     "opponent": "永康國中B",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G1-1-3",
+     "at": "2026-11-22T15:20",
+     "round": "小組賽 第1組",
+     "opponent": "澳根尼協晟五中",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 215,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G1-1-2",
+     "at": "2026-11-21T09:00",
+     "round": "小組賽 第1組",
+     "opponent": "鼎金國中",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G1-2-3",
+     "at": "2026-11-22T09:00",
+     "round": "小組賽 第1組",
+     "opponent": "澳根尼協晟五中",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 216,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G1-2-3",
+     "at": "2026-11-22T09:00",
+     "round": "小組賽 第1組",
+     "opponent": "永康國中B",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G1-1-3",
+     "at": "2026-11-22T15:20",
+     "round": "小組賽 第1組",
+     "opponent": "鼎金國中",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 217,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G2-4-5",
+     "at": "2026-11-21T09:00",
+     "round": "小組賽 第2組",
+     "opponent": "國風國中",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G2-4-6",
+     "at": "2026-11-22T15:20",
+     "round": "小組賽 第2組",
+     "opponent": "頭前國中",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 218,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G2-4-5",
+     "at": "2026-11-21T09:00",
+     "round": "小組賽 第2組",
+     "opponent": "南市新興國中",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G2-5-6",
+     "at": "2026-11-22T09:00",
+     "round": "小組賽 第2組",
+     "opponent": "頭前國中",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 219,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G2-5-6",
+     "at": "2026-11-22T09:00",
+     "round": "小組賽 第2組",
+     "opponent": "國風國中",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G2-4-6",
+     "at": "2026-11-22T15:20",
+     "round": "小組賽 第2組",
+     "opponent": "南市新興國中",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 220,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G3-7-8",
+     "at": "2026-11-21T09:00",
+     "round": "小組賽 第3組",
+     "opponent": "羅東國中",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G3-7-9",
+     "at": "2026-11-22T15:20",
+     "round": "小組賽 第3組",
+     "opponent": "宏正新北青山國中小",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 221,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G3-7-8",
+     "at": "2026-11-21T09:00",
+     "round": "小組賽 第3組",
+     "opponent": "林口國中",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G3-8-9",
+     "at": "2026-11-22T09:00",
+     "round": "小組賽 第3組",
+     "opponent": "宏正新北青山國中小",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 222,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G3-8-9",
+     "at": "2026-11-22T09:00",
+     "round": "小組賽 第3組",
+     "opponent": "羅東國中",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G3-7-9",
+     "at": "2026-11-22T15:20",
+     "round": "小組賽 第3組",
+     "opponent": "林口國中",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 223,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G4-10-11",
+     "at": "2026-11-21T09:00",
+     "round": "小組賽 第4組",
+     "opponent": "員林國中",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G4-10-12",
+     "at": "2026-11-22T15:20",
+     "round": "小組賽 第4組",
+     "opponent": "台電桃市中壢A",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 224,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G4-10-11",
+     "at": "2026-11-21T09:00",
+     "round": "小組賽 第4組",
+     "opponent": "新化國中",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G4-11-12",
+     "at": "2026-11-22T09:00",
+     "round": "小組賽 第4組",
+     "opponent": "台電桃市中壢A",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 225,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G4-11-12",
+     "at": "2026-11-22T09:00",
+     "round": "小組賽 第4組",
+     "opponent": "員林國中",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G4-10-12",
+     "at": "2026-11-22T15:20",
+     "round": "小組賽 第4組",
+     "opponent": "新化國中",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 226,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G5-13-14",
+     "at": "2026-11-21T09:00",
+     "round": "小組賽 第5組",
+     "opponent": "勇源新北三和S",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G5-13-15",
+     "at": "2026-11-22T15:20",
+     "round": "小組賽 第5組",
+     "opponent": "彰興國中",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 227,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G5-13-14",
+     "at": "2026-11-21T09:00",
+     "round": "小組賽 第5組",
+     "opponent": "勇源博愛",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G5-14-15",
+     "at": "2026-11-22T09:00",
+     "round": "小組賽 第5組",
+     "opponent": "彰興國中",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 228,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G5-14-15",
+     "at": "2026-11-22T09:00",
+     "round": "小組賽 第5組",
+     "opponent": "勇源新北三和S",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G5-13-15",
+     "at": "2026-11-22T15:20",
+     "round": "小組賽 第5組",
+     "opponent": "勇源博愛",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 229,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G6-16-17",
+     "at": "2026-11-21T09:00",
+     "round": "小組賽 第6組",
+     "opponent": "台電新北安溪",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G6-16-18",
+     "at": "2026-11-22T09:00",
+     "round": "小組賽 第6組",
+     "opponent": "屏東縣萬巒國中",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G6-16-19",
+     "at": "2026-11-22T15:20",
+     "round": "小組賽 第6組",
+     "opponent": "亞柏江翠國中A",
+     "court": "第9場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 230,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G6-18-19",
+     "at": "2026-11-21T09:00",
+     "round": "小組賽 第6組",
+     "opponent": "屏東縣萬巒國中",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G6-17-19",
+     "at": "2026-11-22T09:00",
+     "round": "小組賽 第6組",
+     "opponent": "台電新北安溪",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G6-16-19",
+     "at": "2026-11-22T15:20",
+     "round": "小組賽 第6組",
+     "opponent": "合庫北市中山(白)",
+     "court": "第9場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 231,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G6-16-17",
+     "at": "2026-11-21T09:00",
+     "round": "小組賽 第6組",
+     "opponent": "合庫北市中山(白)",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G6-17-19",
+     "at": "2026-11-22T09:00",
+     "round": "小組賽 第6組",
+     "opponent": "亞柏江翠國中A",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G6-17-18",
+     "at": "2026-11-22T15:20",
+     "round": "小組賽 第6組",
+     "opponent": "屏東縣萬巒國中",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 232,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G6-18-19",
+     "at": "2026-11-21T09:00",
+     "round": "小組賽 第6組",
+     "opponent": "亞柏江翠國中A",
+     "court": "第7場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G6-16-18",
+     "at": "2026-11-22T09:00",
+     "round": "小組賽 第6組",
+     "opponent": "合庫北市中山(白)",
+     "court": "第6場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G6-17-18",
+     "at": "2026-11-22T15:20",
+     "round": "小組賽 第6組",
+     "opponent": "台電新北安溪",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 233,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G7-20-21",
+     "at": "2026-11-21T09:00",
+     "round": "小組賽 第7組",
+     "opponent": "勇源新北三和(V)",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G7-20-22",
+     "at": "2026-11-22T09:00",
+     "round": "小組賽 第7組",
+     "opponent": "中租大同B",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G7-20-23",
+     "at": "2026-11-22T16:40",
+     "round": "小組賽 第7組",
+     "opponent": "合庫北市中山(黃)",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 234,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G7-22-23",
+     "at": "2026-11-21T09:00",
+     "round": "小組賽 第7組",
+     "opponent": "中租大同B",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G7-21-23",
+     "at": "2026-11-22T09:00",
+     "round": "小組賽 第7組",
+     "opponent": "勇源新北三和(V)",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G7-20-23",
+     "at": "2026-11-22T16:40",
+     "round": "小組賽 第7組",
+     "opponent": "台電桃市中壢B",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 235,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G7-20-21",
+     "at": "2026-11-21T09:00",
+     "round": "小組賽 第7組",
+     "opponent": "台電桃市中壢B",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G7-21-23",
+     "at": "2026-11-22T09:00",
+     "round": "小組賽 第7組",
+     "opponent": "合庫北市中山(黃)",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G7-21-22",
+     "at": "2026-11-22T16:40",
+     "round": "小組賽 第7組",
+     "opponent": "中租大同B",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 236,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G7-22-23",
+     "at": "2026-11-21T09:00",
+     "round": "小組賽 第7組",
+     "opponent": "合庫北市中山(黃)",
+     "court": "第9場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G7-20-22",
+     "at": "2026-11-22T09:00",
+     "round": "小組賽 第7組",
+     "opponent": "台電桃市中壢B",
+     "court": "第8場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G7-21-22",
+     "at": "2026-11-22T16:40",
+     "round": "小組賽 第7組",
+     "opponent": "勇源新北三和(V)",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 237,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G8-24-25",
+     "at": "2026-11-21T09:00",
+     "round": "小組賽 第8組",
+     "opponent": "宜昌國中",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G8-24-26",
+     "at": "2026-11-22T16:40",
+     "round": "小組賽 第8組",
+     "opponent": "興達竹崎高中A",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 238,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G8-24-25",
+     "at": "2026-11-21T09:00",
+     "round": "小組賽 第8組",
+     "opponent": "土銀大毅光明B",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G8-25-26",
+     "at": "2026-11-22T09:00",
+     "round": "小組賽 第8組",
+     "opponent": "興達竹崎高中A",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 239,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G8-25-26",
+     "at": "2026-11-22T09:00",
+     "round": "小組賽 第8組",
+     "opponent": "宜昌國中",
+     "court": "第10場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G8-24-26",
+     "at": "2026-11-22T16:40",
+     "round": "小組賽 第8組",
+     "opponent": "土銀大毅光明B",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 240,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G9-27-28",
+     "at": "2026-11-21T10:00",
+     "round": "小組賽 第9組",
+     "opponent": "士林國中",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G9-27-29",
+     "at": "2026-11-22T16:40",
+     "round": "小組賽 第9組",
+     "opponent": "合庫飛樂豐原A",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 241,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G9-27-28",
+     "at": "2026-11-21T10:00",
+     "round": "小組賽 第9組",
+     "opponent": "亞柏東南國中C",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G9-28-29",
+     "at": "2026-11-22T10:00",
+     "round": "小組賽 第9組",
+     "opponent": "合庫飛樂豐原A",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 242,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G9-28-29",
+     "at": "2026-11-22T10:00",
+     "round": "小組賽 第9組",
+     "opponent": "士林國中",
+     "court": "第1場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G9-27-29",
+     "at": "2026-11-22T16:40",
+     "round": "小組賽 第9組",
+     "opponent": "亞柏東南國中C",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 243,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G10-30-31",
+     "at": "2026-11-21T10:00",
+     "round": "小組賽 第10組",
+     "opponent": "桃園市立瑞坪國中",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G10-30-32",
+     "at": "2026-11-22T16:40",
+     "round": "小組賽 第10組",
+     "opponent": "力積電竹東國中",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 244,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G10-30-31",
+     "at": "2026-11-21T10:00",
+     "round": "小組賽 第10組",
+     "opponent": "永康國中C",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G10-31-32",
+     "at": "2026-11-22T10:00",
+     "round": "小組賽 第10組",
+     "opponent": "力積電竹東國中",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 245,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G10-31-32",
+     "at": "2026-11-22T10:00",
+     "round": "小組賽 第10組",
+     "opponent": "桃園市立瑞坪國中",
+     "court": "第2場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G10-30-32",
+     "at": "2026-11-22T16:40",
+     "round": "小組賽 第10組",
+     "opponent": "永康國中C",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 246,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G11-33-34",
+     "at": "2026-11-21T10:00",
+     "round": "小組賽 第11組",
+     "opponent": "左營國中",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G11-33-35",
+     "at": "2026-11-22T16:40",
+     "round": "小組賽 第11組",
+     "opponent": "合庫中市大墩",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 247,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G11-33-34",
+     "at": "2026-11-21T10:00",
+     "round": "小組賽 第11組",
+     "opponent": "土銀尼克萬和國中B",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G11-34-35",
+     "at": "2026-11-22T10:00",
+     "round": "小組賽 第11組",
+     "opponent": "合庫中市大墩",
+     "court": "第3場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 248,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G11-34-35",
+     "at": "2026-11-22T10:00",
+     "round": "小組賽 第11組",
+     "opponent": "左營國中",
+     "court": "第3場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G11-33-35",
+     "at": "2026-11-22T16:40",
+     "round": "小組賽 第11組",
+     "opponent": "土銀尼克萬和國中B",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 249,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G12-36-37",
+     "at": "2026-11-21T10:00",
+     "round": "小組賽 第12組",
+     "opponent": "亞柏銀冠三民B",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G12-36-38",
+     "at": "2026-11-22T16:40",
+     "round": "小組賽 第12組",
+     "opponent": "亞柏江翠國中B",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 250,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G12-36-37",
+     "at": "2026-11-21T10:00",
+     "round": "小組賽 第12組",
+     "opponent": "亞柏仁德國中",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G12-37-38",
+     "at": "2026-11-22T10:00",
+     "round": "小組賽 第12組",
+     "opponent": "亞柏江翠國中B",
+     "court": "第4場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 251,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G12-37-38",
+     "at": "2026-11-22T10:00",
+     "round": "小組賽 第12組",
+     "opponent": "亞柏銀冠三民B",
+     "court": "第4場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G12-36-38",
+     "at": "2026-11-22T16:40",
+     "round": "小組賽 第12組",
+     "opponent": "亞柏仁德國中",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 252,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G13-39-40",
+     "at": "2026-11-21T10:00",
+     "round": "小組賽 第13組",
+     "opponent": "新竹市立光華國中B",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G13-39-41",
+     "at": "2026-11-22T16:40",
+     "round": "小組賽 第13組",
+     "opponent": "合庫北市中山(紅)",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 253,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G13-39-40",
+     "at": "2026-11-21T10:00",
+     "round": "小組賽 第13組",
+     "opponent": "後甲國中",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G13-40-41",
+     "at": "2026-11-22T10:00",
+     "round": "小組賽 第13組",
+     "opponent": "合庫北市中山(紅)",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 254,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-G13-40-41",
+     "at": "2026-11-22T10:00",
+     "round": "小組賽 第13組",
+     "opponent": "新竹市立光華國中B",
+     "court": "第5場地",
+     "status": "scheduled"
+    },
+    {
+     "matchId": "國女團-G13-39-41",
+     "at": "2026-11-22T16:40",
+     "round": "小組賽 第13組",
+     "opponent": "後甲國中",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 255,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-M8",
+     "at": "2026-11-24T10:20",
+     "round": "會內賽 第1輪 #8",
+     "court": "第5場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 256,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-M9",
+     "at": "2026-11-24T10:20",
+     "round": "會內賽 16強賽 #9",
+     "court": "第6場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 257,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-M10",
+     "at": "2026-11-24T10:20",
+     "round": "會內賽 16強賽 #10",
+     "court": "第7場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 258,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-M11",
+     "at": "2026-11-24T10:20",
+     "round": "會內賽 16強賽 #11",
+     "court": "第8場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 259,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-M12",
+     "at": "2026-11-24T10:20",
+     "round": "會內賽 16強賽 #12",
+     "court": "第9場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 260,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-M13",
+     "at": "2026-11-24T10:20",
+     "round": "會內賽 16強賽 #13",
+     "court": "第10場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 261,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-M14",
+     "at": "2026-11-24T11:40",
+     "round": "會內賽 16強賽 #14",
+     "court": "第1場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  },
+  {
+   "teamId": 262,
+   "status": "unknown",
+   "nextMatches": [
+    {
+     "matchId": "國女團-M15",
+     "at": "2026-11-24T11:40",
+     "round": "會內賽 16強賽 #15",
+     "court": "第2場地",
+     "status": "scheduled"
+    }
+   ],
+   "source": "115年全國國高中盃團體羽球錦標賽_賽程表_1104.xlsx（場地分配表）"
+  }
+ ]
+}

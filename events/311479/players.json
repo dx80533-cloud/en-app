@@ -1,0 +1,110 @@
+{
+ "source": "2026台北青少年羽球國際系列賽_南崁高中與光明國中賽程表.pdf（使用者提供，12/8 版）",
+ "schools": [
+  {
+   "name": "南崁高中",
+   "color": "#ffb020"
+  },
+  {
+   "name": "光明國中",
+   "color": "#35e0ff"
+  }
+ ],
+ "players": [
+  {
+   "zh": "李銘川",
+   "en": "Ming Chuan Li",
+   "school": "南崁高中"
+  },
+  {
+   "zh": "楊奕宏",
+   "en": "Yi Hung Yang",
+   "school": "南崁高中"
+  },
+  {
+   "zh": "鄭祺德",
+   "en": "Chi Te Cheng",
+   "school": "南崁高中"
+  },
+  {
+   "zh": "洪梓博",
+   "en": "Tzu Po Hung",
+   "school": "南崁高中"
+  },
+  {
+   "zh": "黃浩瑋",
+   "en": "Hao Wei Huang",
+   "school": "南崁高中"
+  },
+  {
+   "zh": "林晨凡",
+   "en": "Chen Fan Lin",
+   "school": "南崁高中"
+  },
+  {
+   "zh": "王奕涵",
+   "en": "Yi Han Wang",
+   "school": "南崁高中"
+  },
+  {
+   "zh": "黃郁喬",
+   "en": "Yu Chiao Huang",
+   "school": "南崁高中"
+  },
+  {
+   "zh": "陳翊菲",
+   "en": "Yi Fei Chen",
+   "school": "南崁高中"
+  },
+  {
+   "zh": "王泠又",
+   "en": "Ling Yu Wang",
+   "school": "南崁高中"
+  },
+  {
+   "zh": "張瓅心",
+   "en": "Li Sin Chang",
+   "school": "南崁高中"
+  },
+  {
+   "zh": "劉佳恩",
+   "en": "Chia En Liu",
+   "school": "南崁高中"
+  },
+  {
+   "zh": "陳宜蓁",
+   "en": "Yi Chen Chen",
+   "school": "南崁高中",
+   "uncertain": true
+  },
+  {
+   "zh": "徐尚安",
+   "en": "Shang An Hsu",
+   "school": "光明國中"
+  },
+  {
+   "zh": "蕭冠霖",
+   "en": "Kuan Lin Hsiao",
+   "school": "光明國中"
+  },
+  {
+   "zh": "朱鵬羽",
+   "en": "Peng Yu Chu",
+   "school": "大同高中"
+  },
+  {
+   "zh": "陳冠華",
+   "en": "Kuan Hua Chen",
+   "school": ""
+  },
+  {
+   "zh": "廖維擇",
+   "en": "Wei Tse Liao",
+   "school": ""
+  },
+  {
+   "zh": "陳羿承",
+   "en": "Yi Cheng Chen"
+  }
+ ]
+}
